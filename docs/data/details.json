@@ -2003,49 +2003,49 @@
     }
   },
   "Boston|2027-03-29|2027-04-03": {
-    "price": 553,
-    "quoted": 553,
-    "checked_at": "2026-11-08T14:50:18+00:00",
+    "price": 573,
+    "quoted": 573,
+    "checked_at": "2026-11-29T21:45:46+00:00",
     "max_layover_min": 180,
     "outbound": {
       "segments": [
         {
-          "airline": "Delta",
-          "flight": "DL 2741",
+          "airline": "United",
+          "flight": "UA 2488",
           "from": "MCI",
-          "depart": "2027-03-29 14:15",
-          "to": "DTW",
-          "arrive": "2027-03-29 17:09",
-          "minutes": 114,
+          "depart": "2027-03-29 06:16",
+          "to": "ORD",
+          "arrive": "2027-03-29 08:00",
+          "minutes": 104,
           "overnight": false
         },
         {
-          "airline": "Delta",
-          "flight": "DL 1707",
-          "from": "DTW",
-          "depart": "2027-03-29 17:45",
+          "airline": "United",
+          "flight": "UA 2297",
+          "from": "ORD",
+          "depart": "2027-03-29 08:46",
           "to": "BOS",
-          "arrive": "2027-03-29 19:45",
-          "minutes": 120,
+          "arrive": "2027-03-29 12:17",
+          "minutes": 151,
           "overnight": false
         }
       ],
       "layovers": [
         {
-          "name": "Detroit Metropolitan Wayne County Airport",
-          "code": "DTW",
-          "minutes": 36,
+          "name": "Chicago O'Hare International Airport",
+          "code": "ORD",
+          "minutes": 46,
           "overnight": false
         }
       ],
-      "minutes": 270
+      "minutes": 301
     },
     "return": null
   },
   "Boston|2027-03-30|2027-04-04": {
-    "price": 477,
-    "quoted": 477,
-    "checked_at": "2026-11-08T14:50:20+00:00",
+    "price": 512,
+    "quoted": 512,
+    "checked_at": "2026-11-29T21:45:48+00:00",
     "max_layover_min": 180,
     "outbound": {
       "segments": [
@@ -2066,48 +2066,65 @@
     "return": null
   },
   "Boston|2027-05-14|2027-05-19": {
-    "price": 543,
-    "quoted": 543,
-    "checked_at": "2026-11-08T14:50:21+00:00",
+    "price": 553,
+    "quoted": 553,
+    "checked_at": "2026-11-29T21:45:51+00:00",
     "max_layover_min": 180,
     "outbound": {
       "segments": [
         {
-          "airline": "Delta",
-          "flight": "DL 675",
+          "airline": "Southwest",
+          "flight": "WN 966",
           "from": "MCI",
-          "depart": "2027-05-14 10:10",
+          "depart": "2027-05-14 12:30",
           "to": "BOS",
-          "arrive": "2027-05-14 14:09",
-          "minutes": 179,
+          "arrive": "2027-05-14 16:30",
+          "minutes": 180,
           "overnight": false
         }
       ],
       "layovers": [],
-      "minutes": 179
+      "minutes": 180
     },
     "return": null
   },
   "Boston|2027-05-15|2027-05-20": {
-    "price": 543,
-    "quoted": 543,
-    "checked_at": "2026-11-08T14:50:22+00:00",
+    "price": 511,
+    "quoted": 511,
+    "checked_at": "2026-11-29T21:45:54+00:00",
     "max_layover_min": 180,
     "outbound": {
       "segments": [
         {
-          "airline": "Delta",
-          "flight": "DL 675",
+          "airline": "Southwest",
+          "flight": "WN 1076",
           "from": "MCI",
-          "depart": "2027-05-15 10:10",
+          "depart": "2027-05-15 09:50",
+          "to": "MDW",
+          "arrive": "2027-05-15 11:20",
+          "minutes": 90,
+          "overnight": false
+        },
+        {
+          "airline": "Southwest",
+          "flight": "WN 2813",
+          "from": "MDW",
+          "depart": "2027-05-15 12:00",
           "to": "BOS",
-          "arrive": "2027-05-15 14:09",
-          "minutes": 179,
+          "arrive": "2027-05-15 15:25",
+          "minutes": 145,
           "overnight": false
         }
       ],
-      "layovers": [],
-      "minutes": 179
+      "layovers": [
+        {
+          "name": "Chicago Midway International Airport",
+          "code": "MDW",
+          "minutes": 40,
+          "overnight": false
+        }
+      ],
+      "minutes": 275
     },
     "return": null
   }

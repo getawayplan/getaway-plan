@@ -2860,5 +2860,73 @@
     ],
     "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA1LTE0agcIARIDTUNJcgcIARIDTEhScgcIARIDTEdXGicSCjIwMjctMDUtMjBqBwgBEgNMSFJqBwgBEgNMR1dyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
     "max_layover_min": 420
+  },
+  {
+    "ts": "2026-11-29T21:45:46+00:00",
+    "trip_id": "Boston|2027-03-29|2027-04-03",
+    "price": 573,
+    "airlines": [
+      "United"
+    ],
+    "stops": 1,
+    "duration_min": 301,
+    "price_level": "typical",
+    "typical_range": [
+      340,
+      560
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTI5agcIARIDTUNJcgcIARIDQk9TGh4SCjIwMjctMDQtMDNqBwgBEgNCT1NyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 180
+  },
+  {
+    "ts": "2026-11-29T21:45:48+00:00",
+    "trip_id": "Boston|2027-03-30|2027-04-04",
+    "price": 512,
+    "airlines": [
+      "Southwest"
+    ],
+    "stops": 0,
+    "duration_min": 175,
+    "price_level": "high",
+    "typical_range": [
+      295,
+      510
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAzLTMwagcIARIDTUNJcgcIARIDQk9TGh4SCjIwMjctMDQtMDRqBwgBEgNCT1NyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 180
+  },
+  {
+    "ts": "2026-11-29T21:45:51+00:00",
+    "trip_id": "Boston|2027-05-14|2027-05-19",
+    "price": 553,
+    "airlines": [
+      "Southwest"
+    ],
+    "stops": 0,
+    "duration_min": 180,
+    "price_level": "high",
+    "typical_range": [
+      285,
+      500
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA1LTE0agcIARIDTUNJcgcIARIDQk9TGh4SCjIwMjctMDUtMTlqBwgBEgNCT1NyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 180
+  },
+  {
+    "ts": "2026-11-29T21:45:54+00:00",
+    "trip_id": "Boston|2027-05-15|2027-05-20",
+    "price": 511,
+    "airlines": [
+      "Southwest"
+    ],
+    "stops": 1,
+    "duration_min": 275,
+    "price_level": "high",
+    "typical_range": [
+      285,
+      500
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA1LTE1agcIARIDTUNJcgcIARIDQk9TGh4SCjIwMjctMDUtMjBqBwgBEgNCT1NyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 180
   }
 ]
