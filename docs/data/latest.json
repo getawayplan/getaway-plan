@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T21:45:54+00:00",
+  "generated_at": "2026-12-01T04:42:46+00:00",
   "mode": "live",
   "home_airports": [
     "MCI"
   ],
   "currency": "USD",
-  "searches_used_this_month": 186,
+  "searches_used_this_month": 11,
   "monthly_search_budget": 240,
-  "estimated_searches_next_30_days": 126,
+  "estimated_searches_next_30_days": 123,
   "config": {
     "home_airports": [
       "MCI"
@@ -115,9 +115,9 @@
       ],
       "max_price": 350,
       "best_trip_id": "Boston|2027-01-13|2027-01-18",
-      "best_price": 315,
+      "best_price": 406,
       "best_kind": "round_trip",
-      "under_ceiling": true
+      "under_ceiling": false
     },
     {
       "name": "New York City",
@@ -127,8 +127,8 @@
         "EWR"
       ],
       "max_price": 500,
-      "best_trip_id": "New York City|2027-01-01|2027-01-05",
-      "best_price": 403,
+      "best_trip_id": "New York City|2027-01-14|2027-01-18",
+      "best_price": 315,
       "best_kind": "round_trip",
       "under_ceiling": true
     },
@@ -184,7 +184,7 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 19,
+      "days_out": 17,
       "phase": "late",
       "best_from": "2026-10-12",
       "best_until": "2026-11-16",
@@ -260,11 +260,11 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 32,
-      "phase": "prime",
+      "days_out": 30,
+      "phase": "late",
       "best_from": "2026-10-25",
       "best_until": "2026-11-29",
-      "check_every_days": 3,
+      "check_every_days": 5,
       "status": "ok",
       "price": 505,
       "airlines": [
@@ -336,13 +336,13 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 45,
+      "days_out": 43,
       "phase": "prime",
       "best_from": "2026-11-07",
       "best_until": "2026-12-12",
       "check_every_days": 3,
       "status": "ok",
-      "price": 315,
+      "price": 406,
       "airlines": [
         "Southwest"
       ],
@@ -351,17 +351,17 @@
       "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTEzagcIARIDTUNJcgcIARIDQk9TGh4SCjIwMjctMDEtMThqBwgBEgNCT1NyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
       "price_level": "typical",
       "typical_range": [
-        255,
+        265,
         475
       ],
-      "observed_at": "2026-11-27T15:09:25+00:00",
-      "prev_price": 331,
-      "delta": -16,
+      "observed_at": "2026-12-01T04:42:24+00:00",
+      "prev_price": 315,
+      "delta": 91,
       "low_price": 315,
-      "observations": 4,
-      "effective_price": 315,
+      "observations": 5,
+      "effective_price": 406,
       "oneway": null,
-      "under_ceiling": true,
+      "under_ceiling": false,
       "lowest_yet": false,
       "outbound_flight": {
         "segments": [
@@ -396,39 +396,7 @@
         ],
         "minutes": 290
       },
-      "return_flight": {
-        "segments": [
-          {
-            "airline": "Frontier",
-            "flight": "F9 3347",
-            "from": "BOS",
-            "depart": "2027-01-18 10:13",
-            "to": "MCO",
-            "arrive": "2027-01-18 13:49",
-            "minutes": 216,
-            "overnight": false
-          },
-          {
-            "airline": "Frontier",
-            "flight": "F9 4175",
-            "from": "MCO",
-            "depart": "2027-01-18 14:59",
-            "to": "MCI",
-            "arrive": "2027-01-18 17:11",
-            "minutes": 192,
-            "overnight": false
-          }
-        ],
-        "layovers": [
-          {
-            "name": "Orlando International Airport",
-            "code": "MCO",
-            "minutes": 70,
-            "overnight": false
-          }
-        ],
-        "minutes": 478
-      }
+      "return_flight": null
     },
     {
       "id": "New York City|2026-12-18|2026-12-22",
@@ -446,7 +414,7 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 19,
+      "days_out": 17,
       "phase": "late",
       "best_from": "2026-10-12",
       "best_until": "2026-11-16",
@@ -524,11 +492,11 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 33,
-      "phase": "prime",
+      "days_out": 31,
+      "phase": "late",
       "best_from": "2026-10-26",
       "best_until": "2026-11-30",
-      "check_every_days": 3,
+      "check_every_days": 5,
       "status": "ok",
       "price": 403,
       "airlines": [
@@ -600,64 +568,109 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 46,
+      "days_out": 44,
       "phase": "prime",
       "best_from": "2026-11-08",
       "best_until": "2026-12-13",
       "check_every_days": 3,
       "status": "ok",
-      "price": 411,
+      "price": 315,
       "airlines": [
-        "Delta"
+        "United"
       ],
       "stops": 0,
-      "duration_min": 169,
+      "duration_min": 165,
       "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTAxLTE0agcIARIDTUNJcgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSGjASCjIwMjctMDEtMThqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
       "price_level": "typical",
       "typical_range": [
-        210,
-        445
+        215,
+        455
       ],
-      "observed_at": "2026-11-27T15:09:31+00:00",
-      "prev_price": 433,
-      "delta": -22,
-      "low_price": 353,
-      "observations": 7,
-      "effective_price": 411,
-      "oneway": null,
+      "observed_at": "2026-12-01T04:42:32+00:00",
+      "prev_price": 411,
+      "delta": -96,
+      "low_price": 315,
+      "observations": 8,
+      "effective_price": 315,
+      "oneway": {
+        "total": 316,
+        "out_price": 158,
+        "back_price": 158,
+        "out_airlines": [
+          "United"
+        ],
+        "back_airlines": [
+          "United"
+        ],
+        "out_flight": {
+          "segments": [
+            {
+              "airline": "United",
+              "flight": "UA 3475",
+              "from": "MCI",
+              "depart": "2027-01-14 15:25",
+              "to": "EWR",
+              "arrive": "2027-01-14 19:10",
+              "minutes": 165,
+              "overnight": false
+            }
+          ],
+          "layovers": [],
+          "minutes": 165
+        },
+        "back_flight": {
+          "segments": [
+            {
+              "airline": "United",
+              "flight": "UA 3576",
+              "from": "EWR",
+              "depart": "2027-01-18 14:39",
+              "to": "MCI",
+              "arrive": "2027-01-18 17:09",
+              "minutes": 210,
+              "overnight": false
+            }
+          ],
+          "layovers": [],
+          "minutes": 210
+        },
+        "checked_at": "2026-12-01T04:42:43+00:00",
+        "better": false,
+        "saves": -1
+      },
       "under_ceiling": true,
-      "lowest_yet": false,
+      "lowest_yet": true,
       "outbound_flight": {
         "segments": [
           {
-            "airline": "Delta",
-            "flight": "DL 370",
+            "airline": "United",
+            "flight": "UA 3475",
             "from": "MCI",
-            "depart": "2027-01-14 07:15",
-            "to": "LGA",
-            "arrive": "2027-01-14 11:04",
-            "minutes": 169,
+            "depart": "2027-01-14 15:25",
+            "to": "EWR",
+            "arrive": "2027-01-14 19:10",
+            "minutes": 165,
             "overnight": false
           }
         ],
         "layovers": [],
-        "minutes": 169
+        "minutes": 165
       },
       "return_flight": {
         "segments": [
           {
-            "airline": "Delta",
-            "flight": "DL 5633",
-            "from": "LGA",
-            "depart": "2027-01-18 15:35",
+            "airline": "United",
+            "flight": "UA 3576",
+            "from": "EWR",
+            "depart": "2027-01-18 14:39",
             "to": "MCI",
-            "arrive": "2027-01-18 18:16",
-            "minutes": 221,
+            "arrive": "2027-01-18 17:09",
+            "minutes": 210,
             "overnight": false
           }
         ],
         "layovers": [],
-        "minutes": 221
+        "minutes": 210
       }
     },
     {
@@ -676,7 +689,7 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 19,
+      "days_out": 17,
       "phase": "late",
       "best_from": "2026-10-12",
       "best_until": "2026-11-16",
@@ -754,11 +767,11 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 33,
-      "phase": "prime",
+      "days_out": 31,
+      "phase": "late",
       "best_from": "2026-10-26",
       "best_until": "2026-11-30",
-      "check_every_days": 3,
+      "check_every_days": 5,
       "status": "ok",
       "price": 280,
       "airlines": [
@@ -894,13 +907,13 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 46,
+      "days_out": 44,
       "phase": "prime",
       "best_from": "2026-11-08",
       "best_until": "2026-12-13",
       "check_every_days": 3,
       "status": "ok",
-      "price": 287,
+      "price": 309,
       "airlines": [
         "Southwest"
       ],
@@ -910,15 +923,77 @@
       "price_level": "typical",
       "typical_range": [
         190,
-        345
+        350
       ],
-      "observed_at": "2026-11-27T15:09:42+00:00",
-      "prev_price": 320,
-      "delta": -33,
+      "observed_at": "2026-12-01T04:42:36+00:00",
+      "prev_price": 287,
+      "delta": 22,
       "low_price": 237,
-      "observations": 7,
-      "effective_price": 287,
-      "oneway": null,
+      "observations": 8,
+      "effective_price": 305,
+      "oneway": {
+        "total": 305,
+        "out_price": 155,
+        "back_price": 150,
+        "out_airlines": [
+          "American"
+        ],
+        "back_airlines": [
+          "Frontier"
+        ],
+        "out_flight": {
+          "segments": [
+            {
+              "airline": "American",
+              "flight": "AA 4752",
+              "from": "MCI",
+              "depart": "2027-01-14 06:00",
+              "to": "DCA",
+              "arrive": "2027-01-14 09:40",
+              "minutes": 160,
+              "overnight": false
+            }
+          ],
+          "layovers": [],
+          "minutes": 160
+        },
+        "back_flight": {
+          "segments": [
+            {
+              "airline": "Frontier",
+              "flight": "F9 3663",
+              "from": "BWI",
+              "depart": "2027-01-18 10:22",
+              "to": "MCO",
+              "arrive": "2027-01-18 12:59",
+              "minutes": 157,
+              "overnight": false
+            },
+            {
+              "airline": "Frontier",
+              "flight": "F9 4175",
+              "from": "MCO",
+              "depart": "2027-01-18 14:59",
+              "to": "MCI",
+              "arrive": "2027-01-18 17:11",
+              "minutes": 192,
+              "overnight": false
+            }
+          ],
+          "layovers": [
+            {
+              "name": "Orlando International Airport",
+              "code": "MCO",
+              "minutes": 120,
+              "overnight": false
+            }
+          ],
+          "minutes": 469
+        },
+        "checked_at": "2026-12-01T04:42:46+00:00",
+        "better": true,
+        "saves": 4
+      },
       "under_ceiling": true,
       "lowest_yet": false,
       "outbound_flight": {
@@ -969,7 +1044,7 @@
       "book_lo": 60,
       "book_hi": 143,
       "max_layover_min": 420,
-      "days_out": 19,
+      "days_out": 17,
       "phase": "late",
       "best_from": "2026-07-28",
       "best_until": "2026-10-19",
@@ -1046,7 +1121,7 @@
       "book_lo": 60,
       "book_hi": 143,
       "max_layover_min": 420,
-      "days_out": 31,
+      "days_out": 29,
       "phase": "late",
       "best_from": "2026-08-09",
       "best_until": "2026-10-31",
@@ -1123,7 +1198,7 @@
       "book_lo": 60,
       "book_hi": 143,
       "max_layover_min": 420,
-      "days_out": 43,
+      "days_out": 41,
       "phase": "late",
       "best_from": "2026-08-21",
       "best_until": "2026-11-12",
@@ -1231,7 +1306,7 @@
       "book_lo": 60,
       "book_hi": 143,
       "max_layover_min": 420,
-      "days_out": 19,
+      "days_out": 17,
       "phase": "late",
       "best_from": "2026-07-28",
       "best_until": "2026-10-19",
@@ -1323,7 +1398,7 @@
       "book_lo": 60,
       "book_hi": 143,
       "max_layover_min": 420,
-      "days_out": 30,
+      "days_out": 28,
       "phase": "late",
       "best_from": "2026-08-08",
       "best_until": "2026-10-30",
@@ -1464,7 +1539,7 @@
       "book_lo": 60,
       "book_hi": 143,
       "max_layover_min": 420,
-      "days_out": 40,
+      "days_out": 38,
       "phase": "late",
       "best_from": "2026-08-18",
       "best_until": "2026-11-09",
@@ -1556,7 +1631,7 @@
       "book_lo": 27,
       "book_hi": 62,
       "max_layover_min": 180,
-      "days_out": 120,
+      "days_out": 118,
       "phase": "far",
       "best_from": "2027-01-26",
       "best_until": "2027-03-02",
@@ -1632,7 +1707,7 @@
       "book_lo": 27,
       "book_hi": 62,
       "max_layover_min": 180,
-      "days_out": 121,
+      "days_out": 119,
       "phase": "far",
       "best_from": "2027-01-27",
       "best_until": "2027-03-03",
@@ -1693,7 +1768,7 @@
       "book_lo": 27,
       "book_hi": 62,
       "max_layover_min": 180,
-      "days_out": 120,
+      "days_out": 118,
       "phase": "far",
       "best_from": "2027-01-26",
       "best_until": "2027-03-02",
@@ -1754,7 +1829,7 @@
       "book_lo": 27,
       "book_hi": 62,
       "max_layover_min": 180,
-      "days_out": 122,
+      "days_out": 120,
       "phase": "far",
       "best_from": "2027-01-28",
       "best_until": "2027-03-04",
@@ -1815,7 +1890,7 @@
       "book_lo": 27,
       "book_hi": 62,
       "max_layover_min": 180,
-      "days_out": 120,
+      "days_out": 118,
       "phase": "far",
       "best_from": "2027-01-26",
       "best_until": "2027-03-02",
@@ -1876,7 +1951,7 @@
       "book_lo": 27,
       "book_hi": 62,
       "max_layover_min": 180,
-      "days_out": 122,
+      "days_out": 120,
       "phase": "far",
       "best_from": "2027-01-28",
       "best_until": "2027-03-04",
@@ -1936,13 +2011,13 @@
       "book_lo": 55,
       "book_hi": 138,
       "max_layover_min": 420,
-      "days_out": 120,
+      "days_out": 118,
       "phase": "prime",
       "best_from": "2026-11-11",
       "best_until": "2027-02-02",
       "check_every_days": 3,
       "status": "ok",
-      "price": 933,
+      "price": 860,
       "airlines": [
         "American",
         "British Airways"
@@ -1955,12 +2030,12 @@
         650,
         1200
       ],
-      "observed_at": "2026-11-27T15:09:15+00:00",
-      "prev_price": 962,
-      "delta": -29,
-      "low_price": 933,
-      "observations": 6,
-      "effective_price": 933,
+      "observed_at": "2026-12-01T04:42:23+00:00",
+      "prev_price": 933,
+      "delta": -73,
+      "low_price": 860,
+      "observations": 7,
+      "effective_price": 860,
       "oneway": {
         "total": 1139,
         "out_price": 339,
@@ -2056,10 +2131,10 @@
         },
         "checked_at": "2026-11-27T15:11:15+00:00",
         "better": false,
-        "saves": -206
+        "saves": -279
       },
       "under_ceiling": true,
-      "lowest_yet": false,
+      "lowest_yet": true,
       "outbound_flight": {
         "segments": [
           {
@@ -2123,11 +2198,11 @@
           },
           {
             "airline": "American",
-            "flight": "AA 1428",
+            "flight": "AA 1760",
             "from": "MCO",
-            "depart": "2027-04-04 18:03",
+            "depart": "2027-04-04 18:55",
             "to": "DFW",
-            "arrive": "2027-04-04 20:15",
+            "arrive": "2027-04-04 21:07",
             "minutes": 192,
             "overnight": false
           },
@@ -2146,13 +2221,13 @@
           {
             "name": "Orlando International Airport",
             "code": "MCO",
-            "minutes": 168,
+            "minutes": 220,
             "overnight": false
           },
           {
             "name": "Dallas Fort Worth International Airport",
             "code": "DFW",
-            "minutes": 100,
+            "minutes": 48,
             "overnight": false
           }
         ],
@@ -2173,7 +2248,7 @@
       "book_lo": 22,
       "book_hi": 57,
       "max_layover_min": 180,
-      "days_out": 166,
+      "days_out": 164,
       "phase": "far",
       "best_from": "2027-03-18",
       "best_until": "2027-04-22",
@@ -2232,7 +2307,7 @@
       "book_lo": 22,
       "book_hi": 57,
       "max_layover_min": 180,
-      "days_out": 167,
+      "days_out": 165,
       "phase": "far",
       "best_from": "2027-03-19",
       "best_until": "2027-04-23",
@@ -2310,7 +2385,7 @@
       "book_lo": 22,
       "book_hi": 57,
       "max_layover_min": 180,
-      "days_out": 166,
+      "days_out": 164,
       "phase": "far",
       "best_from": "2027-03-18",
       "best_until": "2027-04-22",
@@ -2371,7 +2446,7 @@
       "book_lo": 22,
       "book_hi": 57,
       "max_layover_min": 180,
-      "days_out": 168,
+      "days_out": 166,
       "phase": "far",
       "best_from": "2027-03-20",
       "best_until": "2027-04-24",
@@ -2432,7 +2507,7 @@
       "book_lo": 22,
       "book_hi": 57,
       "max_layover_min": 180,
-      "days_out": 166,
+      "days_out": 164,
       "phase": "far",
       "best_from": "2027-03-18",
       "best_until": "2027-04-22",
@@ -2493,7 +2568,7 @@
       "book_lo": 22,
       "book_hi": 57,
       "max_layover_min": 180,
-      "days_out": 168,
+      "days_out": 166,
       "phase": "far",
       "best_from": "2027-03-20",
       "best_until": "2027-04-24",
@@ -2553,7 +2628,7 @@
       "book_lo": 50,
       "book_hi": 133,
       "max_layover_min": 420,
-      "days_out": 166,
+      "days_out": 164,
       "phase": "far",
       "best_from": "2027-01-01",
       "best_until": "2027-03-25",

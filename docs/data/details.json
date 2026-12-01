@@ -1094,94 +1094,94 @@
     "return": null
   },
   "New York City|2027-01-14|2027-01-18": {
-    "price": 411,
-    "quoted": 362,
-    "checked_at": "2026-11-27T15:09:27+00:00",
+    "price": 315,
+    "quoted": 315,
+    "checked_at": "2026-12-01T04:42:26+00:00",
     "max_layover_min": 180,
     "outbound": {
       "segments": [
         {
-          "airline": "Delta",
-          "flight": "DL 370",
+          "airline": "United",
+          "flight": "UA 3475",
           "from": "MCI",
-          "depart": "2027-01-14 07:15",
-          "to": "LGA",
-          "arrive": "2027-01-14 11:04",
-          "minutes": 169,
+          "depart": "2027-01-14 15:25",
+          "to": "EWR",
+          "arrive": "2027-01-14 19:10",
+          "minutes": 165,
           "overnight": false
         }
       ],
       "layovers": [],
-      "minutes": 169
+      "minutes": 165
     },
     "return": {
       "segments": [
         {
-          "airline": "Delta",
-          "flight": "DL 5633",
-          "from": "LGA",
-          "depart": "2027-01-18 15:35",
+          "airline": "United",
+          "flight": "UA 3576",
+          "from": "EWR",
+          "depart": "2027-01-18 14:39",
           "to": "MCI",
-          "arrive": "2027-01-18 18:16",
-          "minutes": 221,
+          "arrive": "2027-01-18 17:09",
+          "minutes": 210,
           "overnight": false
         }
       ],
       "layovers": [],
-      "minutes": 221
+      "minutes": 210
     },
     "oneway": {
-      "checked_at": "2026-11-08T14:50:28+00:00",
+      "checked_at": "2026-12-01T04:42:43+00:00",
       "out": {
-        "price": 207,
+        "price": 158,
         "airlines": [
-          "Delta"
+          "United"
         ],
         "detail": {
           "segments": [
             {
-              "airline": "Delta",
-              "flight": "DL 572",
+              "airline": "United",
+              "flight": "UA 3475",
               "from": "MCI",
-              "depart": "2027-01-14 11:00",
-              "to": "LGA",
-              "arrive": "2027-01-14 14:47",
-              "minutes": 167,
+              "depart": "2027-01-14 15:25",
+              "to": "EWR",
+              "arrive": "2027-01-14 19:10",
+              "minutes": 165,
               "overnight": false
             }
           ],
           "layovers": [],
-          "minutes": 167
+          "minutes": 165
         }
       },
       "back": {
-        "price": 207,
+        "price": 158,
         "airlines": [
-          "Southwest"
+          "United"
         ],
         "detail": {
           "segments": [
             {
-              "airline": "Southwest",
-              "flight": "WN 4798",
-              "from": "LGA",
-              "depart": "2027-01-18 08:45",
+              "airline": "United",
+              "flight": "UA 3576",
+              "from": "EWR",
+              "depart": "2027-01-18 14:39",
               "to": "MCI",
-              "arrive": "2027-01-18 11:05",
-              "minutes": 200,
+              "arrive": "2027-01-18 17:09",
+              "minutes": 210,
               "overnight": false
             }
           ],
           "layovers": [],
-          "minutes": 200
+          "minutes": 210
         }
       }
     }
   },
   "Washington, DC|2027-01-14|2027-01-18": {
-    "price": 287,
-    "quoted": 287,
-    "checked_at": "2026-11-27T15:09:34+00:00",
+    "price": 309,
+    "quoted": 309,
+    "checked_at": "2026-12-01T04:42:34+00:00",
     "max_layover_min": 180,
     "outbound": {
       "segments": [
@@ -1216,31 +1216,9 @@
       "minutes": 175
     },
     "oneway": {
-      "checked_at": "2026-11-08T14:50:26+00:00",
+      "checked_at": "2026-12-01T04:42:46+00:00",
       "out": {
-        "price": 145,
-        "airlines": [
-          "Southwest"
-        ],
-        "detail": {
-          "segments": [
-            {
-              "airline": "Southwest",
-              "flight": "WN 529",
-              "from": "MCI",
-              "depart": "2027-01-14 16:00",
-              "to": "BWI",
-              "arrive": "2027-01-14 19:25",
-              "minutes": 145,
-              "overnight": false
-            }
-          ],
-          "layovers": [],
-          "minutes": 145
-        }
-      },
-      "back": {
-        "price": 145,
+        "price": 155,
         "airlines": [
           "American"
         ],
@@ -1248,25 +1226,64 @@
           "segments": [
             {
               "airline": "American",
-              "flight": "AA 3390",
-              "from": "DCA",
-              "depart": "2027-01-18 07:13",
-              "to": "MCI",
-              "arrive": "2027-01-18 09:19",
-              "minutes": 186,
+              "flight": "AA 4752",
+              "from": "MCI",
+              "depart": "2027-01-14 06:00",
+              "to": "DCA",
+              "arrive": "2027-01-14 09:40",
+              "minutes": 160,
               "overnight": false
             }
           ],
           "layovers": [],
-          "minutes": 186
+          "minutes": 160
+        }
+      },
+      "back": {
+        "price": 150,
+        "airlines": [
+          "Frontier"
+        ],
+        "detail": {
+          "segments": [
+            {
+              "airline": "Frontier",
+              "flight": "F9 3663",
+              "from": "BWI",
+              "depart": "2027-01-18 10:22",
+              "to": "MCO",
+              "arrive": "2027-01-18 12:59",
+              "minutes": 157,
+              "overnight": false
+            },
+            {
+              "airline": "Frontier",
+              "flight": "F9 4175",
+              "from": "MCO",
+              "depart": "2027-01-18 14:59",
+              "to": "MCI",
+              "arrive": "2027-01-18 17:11",
+              "minutes": 192,
+              "overnight": false
+            }
+          ],
+          "layovers": [
+            {
+              "name": "Orlando International Airport",
+              "code": "MCO",
+              "minutes": 120,
+              "overnight": false
+            }
+          ],
+          "minutes": 469
         }
       }
     }
   },
   "London|2027-03-29|2027-04-04": {
-    "price": 933,
-    "quoted": 793,
-    "checked_at": "2026-11-27T15:09:11+00:00",
+    "price": 860,
+    "quoted": 794,
+    "checked_at": "2026-12-01T04:42:18+00:00",
     "max_layover_min": 420,
     "outbound": {
       "segments": [
@@ -1331,11 +1348,11 @@
         },
         {
           "airline": "American",
-          "flight": "AA 1428",
+          "flight": "AA 1760",
           "from": "MCO",
-          "depart": "2027-04-04 18:03",
+          "depart": "2027-04-04 18:55",
           "to": "DFW",
-          "arrive": "2027-04-04 20:15",
+          "arrive": "2027-04-04 21:07",
           "minutes": 192,
           "overnight": false
         },
@@ -1354,13 +1371,13 @@
         {
           "name": "Orlando International Airport",
           "code": "MCO",
-          "minutes": 168,
+          "minutes": 220,
           "overnight": false
         },
         {
           "name": "Dallas Fort Worth International Airport",
           "code": "DFW",
-          "minutes": 100,
+          "minutes": 48,
           "overnight": false
         }
       ],
@@ -1867,9 +1884,9 @@
     }
   },
   "Boston|2027-01-13|2027-01-18": {
-    "price": 315,
-    "quoted": 315,
-    "checked_at": "2026-11-27T15:09:18+00:00",
+    "price": 406,
+    "quoted": 406,
+    "checked_at": "2026-12-01T04:42:24+00:00",
     "max_layover_min": 180,
     "outbound": {
       "segments": [
@@ -1904,39 +1921,7 @@
       ],
       "minutes": 290
     },
-    "return": {
-      "segments": [
-        {
-          "airline": "Frontier",
-          "flight": "F9 3347",
-          "from": "BOS",
-          "depart": "2027-01-18 10:13",
-          "to": "MCO",
-          "arrive": "2027-01-18 13:49",
-          "minutes": 216,
-          "overnight": false
-        },
-        {
-          "airline": "Frontier",
-          "flight": "F9 4175",
-          "from": "MCO",
-          "depart": "2027-01-18 14:59",
-          "to": "MCI",
-          "arrive": "2027-01-18 17:11",
-          "minutes": 192,
-          "overnight": false
-        }
-      ],
-      "layovers": [
-        {
-          "name": "Orlando International Airport",
-          "code": "MCO",
-          "minutes": 70,
-          "overnight": false
-        }
-      ],
-      "minutes": 478
-    },
+    "return": null,
     "oneway": {
       "checked_at": "2026-11-11T15:01:15+00:00",
       "out": {
