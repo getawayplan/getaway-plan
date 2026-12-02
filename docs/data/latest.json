@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01T04:42:46+00:00",
+  "generated_at": "2026-12-02T12:28:32+00:00",
   "mode": "live",
   "home_airports": [
     "MCI"
   ],
   "currency": "USD",
-  "searches_used_this_month": 11,
+  "searches_used_this_month": 27,
   "monthly_search_budget": 240,
   "estimated_searches_next_30_days": 123,
   "config": {
@@ -114,8 +114,8 @@
         "BOS"
       ],
       "max_price": 350,
-      "best_trip_id": "Boston|2027-01-13|2027-01-18",
-      "best_price": 406,
+      "best_trip_id": "Boston|2026-12-31|2027-01-05",
+      "best_price": 387,
       "best_kind": "round_trip",
       "under_ceiling": false
     },
@@ -141,7 +141,7 @@
       ],
       "max_price": 350,
       "best_trip_id": "Washington, DC|2027-01-01|2027-01-05",
-      "best_price": 280,
+      "best_price": 303,
       "best_kind": "round_trip",
       "under_ceiling": true
     },
@@ -164,7 +164,7 @@
       ],
       "max_price": 2400,
       "best_trip_id": "Delhi|2027-01-08|2027-01-18",
-      "best_price": 1627,
+      "best_price": 1726,
       "best_kind": "round_trip",
       "under_ceiling": true
     }
@@ -184,65 +184,48 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 17,
+      "days_out": 16,
       "phase": "late",
       "best_from": "2026-10-12",
       "best_until": "2026-11-16",
       "check_every_days": 5,
       "status": "ok",
-      "price": 646,
+      "price": 673,
       "airlines": [
-        "United"
+        "Southwest"
       ],
-      "stops": 1,
-      "duration_min": 344,
+      "stops": 0,
+      "duration_min": 175,
       "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI2LTEyLTE4agcIARIDTUNJcgcIARIDQk9TGh4SCjIwMjYtMTItMjNqBwgBEgNCT1NyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
       "price_level": "typical",
       "typical_range": [
         300,
-        550
+        560
       ],
-      "observed_at": "2026-11-27T15:10:27+00:00",
-      "prev_price": 506,
-      "delta": 140,
+      "observed_at": "2026-12-02T12:28:07+00:00",
+      "prev_price": 646,
+      "delta": 27,
       "low_price": 482,
-      "observations": 4,
-      "effective_price": 646,
+      "observations": 5,
+      "effective_price": 673,
       "oneway": null,
       "under_ceiling": false,
       "lowest_yet": false,
       "outbound_flight": {
         "segments": [
           {
-            "airline": "United",
-            "flight": "UA 5761",
+            "airline": "Southwest",
+            "flight": "WN 672",
             "from": "MCI",
-            "depart": "2026-12-18 18:34",
-            "to": "ORD",
-            "arrive": "2026-12-18 20:25",
-            "minutes": 111,
-            "overnight": false
-          },
-          {
-            "airline": "United",
-            "flight": "UA 1990",
-            "from": "ORD",
-            "depart": "2026-12-18 21:49",
+            "depart": "2026-12-18 13:55",
             "to": "BOS",
-            "arrive": "2026-12-19 01:18",
-            "minutes": 149,
+            "arrive": "2026-12-18 17:50",
+            "minutes": 175,
             "overnight": false
           }
         ],
-        "layovers": [
-          {
-            "name": "Chicago O'Hare International Airport",
-            "code": "ORD",
-            "minutes": 84,
-            "overnight": false
-          }
-        ],
-        "minutes": 344
+        "layovers": [],
+        "minutes": 175
       },
       "return_flight": null
     },
@@ -260,65 +243,65 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 30,
+      "days_out": 29,
       "phase": "late",
       "best_from": "2026-10-25",
       "best_until": "2026-11-29",
       "check_every_days": 5,
       "status": "ok",
-      "price": 505,
+      "price": 387,
       "airlines": [
-        "Southwest"
+        "American"
       ],
       "stops": 1,
-      "duration_min": 270,
+      "duration_min": 412,
       "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDTUNJcgcIARIDQk9TGh4SCjIwMjctMDEtMDVqBwgBEgNCT1NyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
       "price_level": "typical",
       "typical_range": [
         300,
-        550
+        560
       ],
-      "observed_at": "2026-11-27T15:09:16+00:00",
-      "prev_price": 351,
-      "delta": 154,
+      "observed_at": "2026-12-02T12:27:35+00:00",
+      "prev_price": 505,
+      "delta": -118,
       "low_price": 327,
-      "observations": 4,
-      "effective_price": 505,
+      "observations": 5,
+      "effective_price": 387,
       "oneway": null,
       "under_ceiling": false,
       "lowest_yet": false,
       "outbound_flight": {
         "segments": [
           {
-            "airline": "Southwest",
-            "flight": "WN 4874",
+            "airline": "American",
+            "flight": "AA 4509",
             "from": "MCI",
-            "depart": "2026-12-31 08:15",
-            "to": "STL",
-            "arrive": "2026-12-31 09:30",
-            "minutes": 75,
+            "depart": "2026-12-31 05:05",
+            "to": "ORD",
+            "arrive": "2026-12-31 06:59",
+            "minutes": 114,
             "overnight": false
           },
           {
-            "airline": "Southwest",
-            "flight": "WN 4918",
-            "from": "STL",
-            "depart": "2026-12-31 10:15",
+            "airline": "American",
+            "flight": "AA 1457",
+            "from": "ORD",
+            "depart": "2026-12-31 09:06",
             "to": "BOS",
-            "arrive": "2026-12-31 13:45",
-            "minutes": 150,
+            "arrive": "2026-12-31 12:57",
+            "minutes": 171,
             "overnight": false
           }
         ],
         "layovers": [
           {
-            "name": "St. Louis Lambert International Airport",
-            "code": "STL",
-            "minutes": 45,
+            "name": "Chicago O'Hare International Airport",
+            "code": "ORD",
+            "minutes": 127,
             "overnight": false
           }
         ],
-        "minutes": 270
+        "minutes": 412
       },
       "return_flight": null
     },
@@ -336,7 +319,7 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 43,
+      "days_out": 42,
       "phase": "prime",
       "best_from": "2026-11-07",
       "best_until": "2026-12-12",
@@ -414,65 +397,65 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 17,
+      "days_out": 16,
       "phase": "late",
       "best_from": "2026-10-12",
       "best_until": "2026-11-16",
       "check_every_days": 5,
       "status": "ok",
-      "price": 532,
+      "price": 619,
       "airlines": [
-        "Delta"
+        "United"
       ],
       "stops": 1,
-      "duration_min": 271,
+      "duration_min": 320,
       "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI2LTEyLTE4agcIARIDTUNJcgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSGjASCjIwMjYtMTItMjJqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
       "price_level": "high",
       "typical_range": [
-        295,
-        485
+        305,
+        500
       ],
-      "observed_at": "2026-11-27T15:10:33+00:00",
-      "prev_price": 544,
-      "delta": -12,
+      "observed_at": "2026-12-02T12:28:14+00:00",
+      "prev_price": 532,
+      "delta": 87,
       "low_price": 470,
-      "observations": 9,
-      "effective_price": 532,
+      "observations": 10,
+      "effective_price": 619,
       "oneway": null,
       "under_ceiling": false,
       "lowest_yet": false,
       "outbound_flight": {
         "segments": [
           {
-            "airline": "Delta",
-            "flight": "DL 1256",
+            "airline": "United",
+            "flight": "UA 303",
             "from": "MCI",
-            "depart": "2026-12-18 06:34",
-            "to": "DTW",
-            "arrive": "2026-12-18 09:30",
-            "minutes": 116,
+            "depart": "2026-12-18 07:31",
+            "to": "ORD",
+            "arrive": "2026-12-18 09:22",
+            "minutes": 111,
             "overnight": false
           },
           {
-            "airline": "Delta",
-            "flight": "DL 2577",
-            "from": "DTW",
-            "depart": "2026-12-18 10:20",
+            "airline": "United",
+            "flight": "UA 1856",
+            "from": "ORD",
+            "depart": "2026-12-18 10:30",
             "to": "EWR",
-            "arrive": "2026-12-18 12:05",
-            "minutes": 105,
+            "arrive": "2026-12-18 13:51",
+            "minutes": 141,
             "overnight": false
           }
         ],
         "layovers": [
           {
-            "name": "Detroit Metropolitan Wayne County Airport",
-            "code": "DTW",
-            "minutes": 50,
+            "name": "Chicago O'Hare International Airport",
+            "code": "ORD",
+            "minutes": 68,
             "overnight": false
           }
         ],
-        "minutes": 271
+        "minutes": 320
       },
       "return_flight": null
     },
@@ -492,13 +475,13 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 31,
+      "days_out": 30,
       "phase": "late",
       "best_from": "2026-10-26",
       "best_until": "2026-11-30",
       "check_every_days": 5,
       "status": "ok",
-      "price": 403,
+      "price": 369,
       "airlines": [
         "Southwest"
       ],
@@ -507,15 +490,15 @@
       "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTAxLTAxagcIARIDTUNJcgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSGjASCjIwMjctMDEtMDVqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
       "price_level": "typical",
       "typical_range": [
-        205,
-        410
+        210,
+        415
       ],
-      "observed_at": "2026-11-27T15:09:56+00:00",
-      "prev_price": 433,
-      "delta": -30,
+      "observed_at": "2026-12-02T12:27:46+00:00",
+      "prev_price": 403,
+      "delta": -34,
       "low_price": 353,
-      "observations": 9,
-      "effective_price": 403,
+      "observations": 10,
+      "effective_price": 369,
       "oneway": null,
       "under_ceiling": true,
       "lowest_yet": false,
@@ -568,7 +551,7 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 44,
+      "days_out": 43,
       "phase": "prime",
       "best_from": "2026-11-08",
       "best_until": "2026-12-13",
@@ -689,13 +672,13 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 17,
+      "days_out": 16,
       "phase": "late",
       "best_from": "2026-10-12",
       "best_until": "2026-11-16",
       "check_every_days": 5,
       "status": "ok",
-      "price": 320,
+      "price": 375,
       "airlines": [
         "Frontier"
       ],
@@ -705,16 +688,16 @@
       "price_level": "typical",
       "typical_range": [
         220,
-        380
+        375
       ],
-      "observed_at": "2026-11-27T15:10:34+00:00",
-      "prev_price": 310,
-      "delta": 10,
+      "observed_at": "2026-12-02T12:28:21+00:00",
+      "prev_price": 320,
+      "delta": 55,
       "low_price": 213,
-      "observations": 9,
-      "effective_price": 320,
+      "observations": 10,
+      "effective_price": 375,
       "oneway": null,
-      "under_ceiling": true,
+      "under_ceiling": false,
       "lowest_yet": false,
       "outbound_flight": {
         "segments": [
@@ -767,30 +750,30 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 31,
+      "days_out": 30,
       "phase": "late",
       "best_from": "2026-10-26",
       "best_until": "2026-11-30",
       "check_every_days": 5,
       "status": "ok",
-      "price": 280,
+      "price": 303,
       "airlines": [
-        "Frontier"
+        "Southwest"
       ],
-      "stops": 1,
-      "duration_min": 355,
+      "stops": 0,
+      "duration_min": 145,
       "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTAxLTAxagcIARIDTUNJcgcIARIDRENBcgcIARIDSUFEcgcIARIDQldJGjASCjIwMjctMDEtMDVqBwgBEgNEQ0FqBwgBEgNJQURqBwgBEgNCV0lyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
       "price_level": "typical",
       "typical_range": [
         195,
         335
       ],
-      "observed_at": "2026-11-27T15:09:58+00:00",
-      "prev_price": 333,
-      "delta": -53,
+      "observed_at": "2026-12-02T12:27:58+00:00",
+      "prev_price": 280,
+      "delta": 23,
       "low_price": 235,
-      "observations": 9,
-      "effective_price": 280,
+      "observations": 10,
+      "effective_price": 303,
       "oneway": {
         "total": 365,
         "out_price": 150,
@@ -852,44 +835,42 @@
         },
         "checked_at": "2026-11-27T15:11:24+00:00",
         "better": false,
-        "saves": -85
+        "saves": -62
       },
       "under_ceiling": true,
       "lowest_yet": false,
       "outbound_flight": {
         "segments": [
           {
-            "airline": "Frontier",
-            "flight": "F9 4176",
+            "airline": "Southwest",
+            "flight": "WN 2848",
             "from": "MCI",
-            "depart": "2027-01-01 18:01",
-            "to": "MCO",
-            "arrive": "2027-01-01 21:53",
-            "minutes": 172,
-            "overnight": false
-          },
-          {
-            "airline": "Frontier",
-            "flight": "F9 4072",
-            "from": "MCO",
-            "depart": "2027-01-01 22:36",
-            "to": "BWI",
-            "arrive": "2027-01-02 00:56",
-            "minutes": 140,
+            "depart": "2027-01-01 08:05",
+            "to": "DCA",
+            "arrive": "2027-01-01 11:30",
+            "minutes": 145,
             "overnight": false
           }
         ],
-        "layovers": [
-          {
-            "name": "Orlando International Airport",
-            "code": "MCO",
-            "minutes": 43,
-            "overnight": false
-          }
-        ],
-        "minutes": 355
+        "layovers": [],
+        "minutes": 145
       },
-      "return_flight": null
+      "return_flight": {
+        "segments": [
+          {
+            "airline": "Southwest",
+            "flight": "WN 1527",
+            "from": "DCA",
+            "depart": "2027-01-05 14:10",
+            "to": "MCI",
+            "arrive": "2027-01-05 16:00",
+            "minutes": 170,
+            "overnight": false
+          }
+        ],
+        "layovers": [],
+        "minutes": 170
+      }
     },
     {
       "id": "Washington, DC|2027-01-14|2027-01-18",
@@ -907,7 +888,7 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 44,
+      "days_out": 43,
       "phase": "prime",
       "best_from": "2026-11-08",
       "best_until": "2026-12-13",
@@ -1044,65 +1025,82 @@
       "book_lo": 60,
       "book_hi": 143,
       "max_layover_min": 420,
-      "days_out": 17,
+      "days_out": 16,
       "phase": "late",
       "best_from": "2026-07-28",
       "best_until": "2026-10-19",
       "check_every_days": 5,
       "status": "ok",
-      "price": 1310,
+      "price": 1381,
       "airlines": [
-        "Delta"
+        "United",
+        "SWISS"
       ],
-      "stops": 1,
-      "duration_min": 895,
+      "stops": 2,
+      "duration_min": 1053,
       "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI2LTEyLTE4agcIARIDTUNJcgcIARIDTEhScgcIARIDTEdXGicSCjIwMjYtMTItMjVqBwgBEgNMSFJqBwgBEgNMR1dyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
       "price_level": "typical",
       "typical_range": [
         960,
         1500
       ],
-      "observed_at": "2026-11-27T15:10:17+00:00",
-      "prev_price": 1333,
-      "delta": -23,
+      "observed_at": "2026-12-02T12:28:04+00:00",
+      "prev_price": 1310,
+      "delta": 71,
       "low_price": 1310,
-      "observations": 6,
-      "effective_price": 1310,
+      "observations": 7,
+      "effective_price": 1381,
       "oneway": null,
       "under_ceiling": false,
       "lowest_yet": false,
       "outbound_flight": {
         "segments": [
           {
-            "airline": "Delta",
-            "flight": "DL 675",
+            "airline": "United",
+            "flight": "UA 463",
             "from": "MCI",
-            "depart": "2026-12-18 09:55",
-            "to": "BOS",
-            "arrive": "2026-12-18 13:49",
-            "minutes": 174,
+            "depart": "2026-12-18 11:07",
+            "to": "IAD",
+            "arrive": "2026-12-18 14:32",
+            "minutes": 145,
             "overnight": false
           },
           {
-            "airline": "Delta",
-            "flight": "DL 58",
-            "from": "BOS",
-            "depart": "2026-12-18 19:10",
-            "to": "LHR",
-            "arrive": "2026-12-19 06:50",
-            "minutes": 400,
+            "airline": "United",
+            "flight": "UA 748",
+            "from": "IAD",
+            "depart": "2026-12-18 17:25",
+            "to": "GVA",
+            "arrive": "2026-12-19 07:35",
+            "minutes": 490,
             "overnight": true
+          },
+          {
+            "airline": "SWISS",
+            "flight": "LX 2460",
+            "from": "GVA",
+            "depart": "2026-12-19 10:00",
+            "to": "LGW",
+            "arrive": "2026-12-19 10:40",
+            "minutes": 100,
+            "overnight": false
           }
         ],
         "layovers": [
           {
-            "name": "Boston Logan International Airport",
-            "code": "BOS",
-            "minutes": 321,
+            "name": "Dulles International Airport",
+            "code": "IAD",
+            "minutes": 173,
+            "overnight": false
+          },
+          {
+            "name": "Geneva Airport",
+            "code": "GVA",
+            "minutes": 145,
             "overnight": false
           }
         ],
-        "minutes": 895
+        "minutes": 1053
       },
       "return_flight": null
     },
@@ -1121,13 +1119,13 @@
       "book_lo": 60,
       "book_hi": 143,
       "max_layover_min": 420,
-      "days_out": 29,
+      "days_out": 28,
       "phase": "late",
       "best_from": "2026-08-09",
       "best_until": "2026-10-31",
       "check_every_days": 5,
       "status": "ok",
-      "price": 907,
+      "price": 1088,
       "airlines": [
         "United"
       ],
@@ -1136,18 +1134,18 @@
       "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI2LTEyLTMwagcIARIDTUNJcgcIARIDTEhScgcIARIDTEdXGicSCjIwMjctMDEtMDZqBwgBEgNMSFJqBwgBEgNMR1dyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
       "price_level": "typical",
       "typical_range": [
-        870,
+        900,
         1250
       ],
-      "observed_at": "2026-11-27T15:10:35+00:00",
-      "prev_price": 1090,
-      "delta": -183,
+      "observed_at": "2026-12-02T12:28:32+00:00",
+      "prev_price": 907,
+      "delta": 181,
       "low_price": 907,
-      "observations": 7,
-      "effective_price": 907,
+      "observations": 8,
+      "effective_price": 1088,
       "oneway": null,
       "under_ceiling": true,
-      "lowest_yet": true,
+      "lowest_yet": false,
       "outbound_flight": {
         "segments": [
           {
@@ -1181,7 +1179,39 @@
         ],
         "minutes": 638
       },
-      "return_flight": null
+      "return_flight": {
+        "segments": [
+          {
+            "airline": "United",
+            "flight": "UA 905",
+            "from": "LHR",
+            "depart": "2027-01-06 09:10",
+            "to": "EWR",
+            "arrive": "2027-01-06 12:40",
+            "minutes": 510,
+            "overnight": false
+          },
+          {
+            "airline": "United",
+            "flight": "UA 3576",
+            "from": "EWR",
+            "depart": "2027-01-06 14:39",
+            "to": "MCI",
+            "arrive": "2027-01-06 17:09",
+            "minutes": 210,
+            "overnight": false
+          }
+        ],
+        "layovers": [
+          {
+            "name": "Newark Liberty International Airport",
+            "code": "EWR",
+            "minutes": 119,
+            "overnight": false
+          }
+        ],
+        "minutes": 839
+      }
     },
     {
       "id": "London|2027-01-11|2027-01-18",
@@ -1198,7 +1228,7 @@
       "book_lo": 60,
       "book_hi": 143,
       "max_layover_min": 420,
-      "days_out": 41,
+      "days_out": 40,
       "phase": "late",
       "best_from": "2026-08-21",
       "best_until": "2026-11-12",
@@ -1214,17 +1244,17 @@
       "price_level": "typical",
       "typical_range": [
         610,
-        990
+        980
       ],
-      "observed_at": "2026-11-27T15:10:09+00:00",
-      "prev_price": 1021,
-      "delta": -244,
+      "observed_at": "2026-12-02T12:28:00+00:00",
+      "prev_price": 777,
+      "delta": 0,
       "low_price": 777,
-      "observations": 8,
+      "observations": 9,
       "effective_price": 777,
       "oneway": null,
       "under_ceiling": true,
-      "lowest_yet": true,
+      "lowest_yet": false,
       "outbound_flight": {
         "segments": [
           {
@@ -1306,81 +1336,82 @@
       "book_lo": 60,
       "book_hi": 143,
       "max_layover_min": 420,
-      "days_out": 17,
+      "days_out": 16,
       "phase": "late",
       "best_from": "2026-07-28",
       "best_until": "2026-10-19",
       "check_every_days": 5,
       "status": "ok",
-      "price": 3234,
+      "price": 3245,
       "airlines": [
-        "United"
+        "Delta",
+        "KLM"
       ],
       "stops": 2,
-      "duration_min": 1393,
+      "duration_min": 1866,
       "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI2LTEyLTE4agcIARIDTUNJcgcIARIDREVMGh4SCjIwMjYtMTItMjhqBwgBEgNERUxyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
-      "price_level": "high",
+      "price_level": "typical",
       "typical_range": [
         1600,
         3050
       ],
-      "observed_at": "2026-11-27T15:10:23+00:00",
-      "prev_price": 3236,
-      "delta": -2,
+      "observed_at": "2026-12-02T12:28:06+00:00",
+      "prev_price": 3234,
+      "delta": 11,
       "low_price": 2995,
-      "observations": 6,
-      "effective_price": 3234,
+      "observations": 7,
+      "effective_price": 3245,
       "oneway": null,
       "under_ceiling": false,
       "lowest_yet": false,
       "outbound_flight": {
         "segments": [
           {
-            "airline": "United",
-            "flight": "UA 463",
+            "airline": "Delta",
+            "flight": "DL 1256",
             "from": "MCI",
-            "depart": "2026-12-18 11:07",
-            "to": "IAD",
-            "arrive": "2026-12-18 14:32",
-            "minutes": 145,
+            "depart": "2026-12-18 06:34",
+            "to": "DTW",
+            "arrive": "2026-12-18 09:30",
+            "minutes": 116,
             "overnight": false
           },
           {
-            "airline": "United",
-            "flight": "UA 67",
-            "from": "IAD",
-            "depart": "2026-12-18 17:29",
-            "to": "EWR",
-            "arrive": "2026-12-18 18:56",
-            "minutes": 87,
-            "overnight": false
-          },
-          {
-            "airline": "United",
-            "flight": "UA 82",
-            "from": "EWR",
-            "depart": "2026-12-18 20:30",
-            "to": "DEL",
-            "arrive": "2026-12-19 21:50",
-            "minutes": 890,
+            "airline": "Delta",
+            "flight": "DL 132",
+            "from": "DTW",
+            "depart": "2026-12-18 16:10",
+            "to": "AMS",
+            "arrive": "2026-12-19 06:00",
+            "minutes": 470,
             "overnight": true
+          },
+          {
+            "airline": "KLM",
+            "flight": "KL 871",
+            "from": "AMS",
+            "depart": "2026-12-19 12:30",
+            "to": "DEL",
+            "arrive": "2026-12-20 01:10",
+            "minutes": 490,
+            "overnight": false
           }
         ],
         "layovers": [
           {
-            "name": "Dulles International Airport",
-            "code": "IAD",
-            "minutes": 177,
+            "name": "Detroit Metropolitan Wayne County Airport",
+            "code": "DTW",
+            "minutes": 400,
             "overnight": false
           },
           {
-            "name": "Newark Liberty International Airport",
-            "code": "EWR",
-            "minutes": 94,
+            "name": "Amsterdam Airport Schiphol",
+            "code": "AMS",
+            "minutes": 390,
             "overnight": false
           }
         ],
-        "minutes": 1393
+        "minutes": 1866
       },
       "return_flight": null
     },
@@ -1398,132 +1429,83 @@
       "book_lo": 60,
       "book_hi": 143,
       "max_layover_min": 420,
-      "days_out": 28,
+      "days_out": 27,
       "phase": "late",
       "best_from": "2026-08-08",
       "best_until": "2026-10-30",
       "check_every_days": 5,
       "status": "ok",
-      "price": 4072,
+      "price": 2574,
       "airlines": [
-        "American",
-        "British Airways"
+        "United"
       ],
       "stops": 2,
-      "duration_min": 1304,
+      "duration_min": 1700,
       "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI2LTEyLTI5agcIARIDTUNJcgcIARIDREVMGh4SCjIwMjctMDEtMDhqBwgBEgNERUxyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
       "price_level": "typical",
       "typical_range": [
         1600,
         3050
       ],
-      "observed_at": "2026-11-27T15:10:15+00:00",
-      "prev_price": 4375,
-      "delta": -303,
+      "observed_at": "2026-12-02T12:28:02+00:00",
+      "prev_price": 4072,
+      "delta": -1498,
       "low_price": 2277,
-      "observations": 6,
-      "effective_price": 4072,
+      "observations": 7,
+      "effective_price": 2574,
       "oneway": null,
       "under_ceiling": false,
       "lowest_yet": false,
       "outbound_flight": {
         "segments": [
           {
-            "airline": "American",
-            "flight": "AA 6330",
+            "airline": "United",
+            "flight": "UA 4736",
             "from": "MCI",
-            "depart": "2026-12-29 16:01",
+            "depart": "2026-12-29 06:00",
             "to": "ORD",
-            "arrive": "2026-12-29 17:59",
-            "minutes": 118,
+            "arrive": "2026-12-29 08:00",
+            "minutes": 120,
             "overnight": false
           },
           {
-            "airline": "American",
-            "flight": "AA 86",
+            "airline": "United",
+            "flight": "UA 1856",
             "from": "ORD",
-            "depart": "2026-12-29 18:40",
-            "to": "LHR",
-            "arrive": "2026-12-30 08:35",
-            "minutes": 475,
-            "overnight": true
+            "depart": "2026-12-29 10:30",
+            "to": "EWR",
+            "arrive": "2026-12-29 13:51",
+            "minutes": 141,
+            "overnight": false
           },
           {
-            "airline": "British Airways",
-            "flight": "BA 143",
-            "from": "LHR",
-            "depart": "2026-12-30 11:10",
+            "airline": "United",
+            "flight": "UA 82",
+            "from": "EWR",
+            "depart": "2026-12-29 20:30",
             "to": "DEL",
-            "arrive": "2026-12-31 01:15",
-            "minutes": 515,
-            "overnight": false
+            "arrive": "2026-12-30 21:50",
+            "minutes": 890,
+            "overnight": true
           }
         ],
         "layovers": [
           {
             "name": "Chicago O'Hare International Airport",
             "code": "ORD",
-            "minutes": 41,
-            "overnight": false
-          },
-          {
-            "name": "Heathrow Airport",
-            "code": "LHR",
-            "minutes": 155,
-            "overnight": false
-          }
-        ],
-        "minutes": 1304
-      },
-      "return_flight": {
-        "segments": [
-          {
-            "airline": "British Airways",
-            "flight": "BA 142",
-            "from": "DEL",
-            "depart": "2027-01-08 03:20",
-            "to": "LHR",
-            "arrive": "2027-01-08 07:40",
-            "minutes": 590,
-            "overnight": true
-          },
-          {
-            "airline": "British Airways",
-            "flight": "BA 67",
-            "from": "LHR",
-            "depart": "2027-01-08 13:10",
-            "to": "PHL",
-            "arrive": "2027-01-08 16:15",
-            "minutes": 485,
-            "overnight": false
-          },
-          {
-            "airline": "American",
-            "flight": "AA 2384",
-            "from": "PHL",
-            "depart": "2027-01-08 18:45",
-            "to": "MCI",
-            "arrive": "2027-01-08 21:00",
-            "minutes": 195,
-            "overnight": false
-          }
-        ],
-        "layovers": [
-          {
-            "name": "Heathrow Airport",
-            "code": "LHR",
-            "minutes": 330,
-            "overnight": false
-          },
-          {
-            "name": "Philadelphia International Airport",
-            "code": "PHL",
             "minutes": 150,
             "overnight": false
+          },
+          {
+            "name": "Newark Liberty International Airport",
+            "code": "EWR",
+            "minutes": 399,
+            "overnight": false
           }
         ],
-        "minutes": 1750
-      }
+        "minutes": 1700
+      },
+      "return_flight": null
     },
     {
       "id": "Delhi|2027-01-08|2027-01-18",
@@ -1539,13 +1521,13 @@
       "book_lo": 60,
       "book_hi": 143,
       "max_layover_min": 420,
-      "days_out": 38,
+      "days_out": 37,
       "phase": "late",
       "best_from": "2026-08-18",
       "best_until": "2026-11-09",
       "check_every_days": 5,
       "status": "ok",
-      "price": 1627,
+      "price": 1726,
       "airlines": [
         "United"
       ],
@@ -1554,15 +1536,15 @@
       "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTA4agcIARIDTUNJcgcIARIDREVMGh4SCjIwMjctMDEtMThqBwgBEgNERUxyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
       "price_level": "high",
       "typical_range": [
-        960,
+        970,
         1550
       ],
-      "observed_at": "2026-11-27T15:10:29+00:00",
-      "prev_price": 1733,
-      "delta": -106,
+      "observed_at": "2026-12-02T12:28:12+00:00",
+      "prev_price": 1627,
+      "delta": 99,
       "low_price": 1621,
-      "observations": 8,
-      "effective_price": 1627,
+      "observations": 9,
+      "effective_price": 1726,
       "oneway": null,
       "under_ceiling": true,
       "lowest_yet": false,
@@ -1615,7 +1597,55 @@
         ],
         "minutes": 1609
       },
-      "return_flight": null
+      "return_flight": {
+        "segments": [
+          {
+            "airline": "United",
+            "flight": "UA 83",
+            "from": "DEL",
+            "depart": "2027-01-18 23:55",
+            "to": "EWR",
+            "arrive": "2027-01-19 06:30",
+            "minutes": 1025,
+            "overnight": true
+          },
+          {
+            "airline": "United",
+            "flight": "UA 272",
+            "from": "EWR",
+            "depart": "2027-01-19 10:30",
+            "to": "IAD",
+            "arrive": "2027-01-19 11:51",
+            "minutes": 81,
+            "overnight": false
+          },
+          {
+            "airline": "United",
+            "flight": "UA 3412",
+            "from": "IAD",
+            "depart": "2027-01-19 12:40",
+            "to": "MCI",
+            "arrive": "2027-01-19 14:44",
+            "minutes": 184,
+            "overnight": false
+          }
+        ],
+        "layovers": [
+          {
+            "name": "Newark Liberty International Airport",
+            "code": "EWR",
+            "minutes": 240,
+            "overnight": false
+          },
+          {
+            "name": "Dulles International Airport",
+            "code": "IAD",
+            "minutes": 49,
+            "overnight": false
+          }
+        ],
+        "minutes": 1579
+      }
     },
     {
       "id": "Boston|2027-03-29|2027-04-03",
@@ -1631,7 +1661,7 @@
       "book_lo": 27,
       "book_hi": 62,
       "max_layover_min": 180,
-      "days_out": 118,
+      "days_out": 117,
       "phase": "far",
       "best_from": "2027-01-26",
       "best_until": "2027-03-02",
@@ -1707,7 +1737,7 @@
       "book_lo": 27,
       "book_hi": 62,
       "max_layover_min": 180,
-      "days_out": 119,
+      "days_out": 118,
       "phase": "far",
       "best_from": "2027-01-27",
       "best_until": "2027-03-03",
@@ -1768,7 +1798,7 @@
       "book_lo": 27,
       "book_hi": 62,
       "max_layover_min": 180,
-      "days_out": 118,
+      "days_out": 117,
       "phase": "far",
       "best_from": "2027-01-26",
       "best_until": "2027-03-02",
@@ -1829,7 +1859,7 @@
       "book_lo": 27,
       "book_hi": 62,
       "max_layover_min": 180,
-      "days_out": 120,
+      "days_out": 119,
       "phase": "far",
       "best_from": "2027-01-28",
       "best_until": "2027-03-04",
@@ -1890,7 +1920,7 @@
       "book_lo": 27,
       "book_hi": 62,
       "max_layover_min": 180,
-      "days_out": 118,
+      "days_out": 117,
       "phase": "far",
       "best_from": "2027-01-26",
       "best_until": "2027-03-02",
@@ -1951,7 +1981,7 @@
       "book_lo": 27,
       "book_hi": 62,
       "max_layover_min": 180,
-      "days_out": 120,
+      "days_out": 119,
       "phase": "far",
       "best_from": "2027-01-28",
       "best_until": "2027-03-04",
@@ -2011,7 +2041,7 @@
       "book_lo": 55,
       "book_hi": 138,
       "max_layover_min": 420,
-      "days_out": 118,
+      "days_out": 117,
       "phase": "prime",
       "best_from": "2026-11-11",
       "best_until": "2027-02-02",
@@ -2248,7 +2278,7 @@
       "book_lo": 22,
       "book_hi": 57,
       "max_layover_min": 180,
-      "days_out": 164,
+      "days_out": 163,
       "phase": "far",
       "best_from": "2027-03-18",
       "best_until": "2027-04-22",
@@ -2307,7 +2337,7 @@
       "book_lo": 22,
       "book_hi": 57,
       "max_layover_min": 180,
-      "days_out": 165,
+      "days_out": 164,
       "phase": "far",
       "best_from": "2027-03-19",
       "best_until": "2027-04-23",
@@ -2385,7 +2415,7 @@
       "book_lo": 22,
       "book_hi": 57,
       "max_layover_min": 180,
-      "days_out": 164,
+      "days_out": 163,
       "phase": "far",
       "best_from": "2027-03-18",
       "best_until": "2027-04-22",
@@ -2446,7 +2476,7 @@
       "book_lo": 22,
       "book_hi": 57,
       "max_layover_min": 180,
-      "days_out": 166,
+      "days_out": 165,
       "phase": "far",
       "best_from": "2027-03-20",
       "best_until": "2027-04-24",
@@ -2507,7 +2537,7 @@
       "book_lo": 22,
       "book_hi": 57,
       "max_layover_min": 180,
-      "days_out": 164,
+      "days_out": 163,
       "phase": "far",
       "best_from": "2027-03-18",
       "best_until": "2027-04-22",
@@ -2568,7 +2598,7 @@
       "book_lo": 22,
       "book_hi": 57,
       "max_layover_min": 180,
-      "days_out": 166,
+      "days_out": 165,
       "phase": "far",
       "best_from": "2027-03-20",
       "best_until": "2027-04-24",
@@ -2628,7 +2658,7 @@
       "book_lo": 50,
       "book_hi": 133,
       "max_layover_min": 420,
-      "days_out": 164,
+      "days_out": 163,
       "phase": "far",
       "best_from": "2027-01-01",
       "best_until": "2027-03-25",
