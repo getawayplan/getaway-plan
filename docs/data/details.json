@@ -1140,41 +1140,41 @@
     "return": null
   },
   "New York City|2027-01-14|2027-01-18": {
-    "price": 315,
-    "quoted": 315,
-    "checked_at": "2026-12-01T04:42:26+00:00",
+    "price": 411,
+    "quoted": 362,
+    "checked_at": "2026-12-04T22:00:16+00:00",
     "max_layover_min": 180,
     "outbound": {
       "segments": [
         {
-          "airline": "United",
-          "flight": "UA 3475",
+          "airline": "Delta",
+          "flight": "DL 370",
           "from": "MCI",
-          "depart": "2027-01-14 15:25",
-          "to": "EWR",
-          "arrive": "2027-01-14 19:10",
-          "minutes": 165,
+          "depart": "2027-01-14 07:15",
+          "to": "LGA",
+          "arrive": "2027-01-14 11:04",
+          "minutes": 169,
           "overnight": false
         }
       ],
       "layovers": [],
-      "minutes": 165
+      "minutes": 169
     },
     "return": {
       "segments": [
         {
-          "airline": "United",
-          "flight": "UA 3576",
-          "from": "EWR",
-          "depart": "2027-01-18 14:39",
+          "airline": "Delta",
+          "flight": "DL 563",
+          "from": "LGA",
+          "depart": "2027-01-18 20:35",
           "to": "MCI",
-          "arrive": "2027-01-18 17:09",
-          "minutes": 210,
+          "arrive": "2027-01-18 23:09",
+          "minutes": 214,
           "overnight": false
         }
       ],
       "layovers": [],
-      "minutes": 210
+      "minutes": 214
     },
     "oneway": {
       "checked_at": "2026-12-01T04:42:43+00:00",
@@ -1225,41 +1225,41 @@
     }
   },
   "Washington, DC|2027-01-14|2027-01-18": {
-    "price": 309,
-    "quoted": 309,
-    "checked_at": "2026-12-01T04:42:34+00:00",
+    "price": 267,
+    "quoted": 267,
+    "checked_at": "2026-12-04T22:00:29+00:00",
     "max_layover_min": 180,
     "outbound": {
       "segments": [
         {
-          "airline": "Southwest",
-          "flight": "WN 2409",
+          "airline": "American",
+          "flight": "AA 3390",
           "from": "MCI",
-          "depart": "2027-01-14 07:50",
+          "depart": "2027-01-14 09:49",
           "to": "DCA",
-          "arrive": "2027-01-14 11:15",
-          "minutes": 145,
+          "arrive": "2027-01-14 13:19",
+          "minutes": 150,
           "overnight": false
         }
       ],
       "layovers": [],
-      "minutes": 145
+      "minutes": 150
     },
     "return": {
       "segments": [
         {
-          "airline": "Southwest",
-          "flight": "WN 1353",
+          "airline": "American",
+          "flight": "AA 3390",
           "from": "DCA",
-          "depart": "2027-01-18 08:00",
+          "depart": "2027-01-18 07:13",
           "to": "MCI",
-          "arrive": "2027-01-18 09:55",
-          "minutes": 175,
+          "arrive": "2027-01-18 09:19",
+          "minutes": 186,
           "overnight": false
         }
       ],
       "layovers": [],
-      "minutes": 175
+      "minutes": 186
     },
     "oneway": {
       "checked_at": "2026-12-01T04:42:46+00:00",
@@ -1327,9 +1327,9 @@
     }
   },
   "London|2027-03-29|2027-04-04": {
-    "price": 860,
-    "quoted": 794,
-    "checked_at": "2026-12-01T04:42:18+00:00",
+    "price": 1007,
+    "quoted": 943,
+    "checked_at": "2026-12-04T22:00:05+00:00",
     "max_layover_min": 420,
     "outbound": {
       "segments": [
@@ -1394,11 +1394,11 @@
         },
         {
           "airline": "American",
-          "flight": "AA 1760",
+          "flight": "AA 1428",
           "from": "MCO",
-          "depart": "2027-04-04 18:55",
+          "depart": "2027-04-04 18:03",
           "to": "DFW",
-          "arrive": "2027-04-04 21:07",
+          "arrive": "2027-04-04 20:15",
           "minutes": 192,
           "overnight": false
         },
@@ -1417,20 +1417,20 @@
         {
           "name": "Orlando International Airport",
           "code": "MCO",
-          "minutes": 220,
+          "minutes": 168,
           "overnight": false
         },
         {
           "name": "Dallas Fort Worth International Airport",
           "code": "DFW",
-          "minutes": 48,
+          "minutes": 100,
           "overnight": false
         }
       ],
       "minutes": 1133
     },
     "oneway": {
-      "checked_at": "2026-11-27T15:11:15+00:00",
+      "checked_at": "2026-12-04T22:00:41+00:00",
       "out": {
         "price": 339,
         "airlines": [
@@ -1471,7 +1471,7 @@
         }
       },
       "back": {
-        "price": 800,
+        "price": 793,
         "airlines": [
           "British Airways",
           "American"
@@ -1913,9 +1913,9 @@
     }
   },
   "Boston|2027-01-13|2027-01-18": {
-    "price": 406,
-    "quoted": 406,
-    "checked_at": "2026-12-01T04:42:24+00:00",
+    "price": 304,
+    "quoted": 304,
+    "checked_at": "2026-12-04T22:00:10+00:00",
     "max_layover_min": 180,
     "outbound": {
       "segments": [
@@ -1950,68 +1950,83 @@
       ],
       "minutes": 290
     },
-    "return": null,
-    "oneway": {
-      "checked_at": "2026-11-11T15:01:15+00:00",
-      "out": {
-        "price": 156,
-        "airlines": [
-          "Delta"
-        ],
-        "detail": {
-          "segments": [
-            {
-              "airline": "Delta",
-              "flight": "DL 5823",
-              "from": "MCI",
-              "depart": "2027-01-13 15:05",
-              "to": "BOS",
-              "arrive": "2027-01-13 19:11",
-              "minutes": 186,
-              "overnight": false
-            }
-          ],
-          "layovers": [],
-          "minutes": 186
+    "return": {
+      "segments": [
+        {
+          "airline": "Southwest",
+          "flight": "WN 3608",
+          "from": "BOS",
+          "depart": "2027-01-18 17:00",
+          "to": "MCI",
+          "arrive": "2027-01-18 19:55",
+          "minutes": 235,
+          "overnight": false
         }
-      },
-      "back": {
-        "price": 165,
+      ],
+      "layovers": [],
+      "minutes": 235
+    },
+    "oneway": {
+      "checked_at": "2026-12-04T22:00:48+00:00",
+      "out": {
+        "price": 150,
         "airlines": [
-          "Frontier"
+          "Southwest"
         ],
         "detail": {
           "segments": [
             {
-              "airline": "Frontier",
-              "flight": "F9 3347",
-              "from": "BOS",
-              "depart": "2027-01-18 10:13",
-              "to": "MCO",
-              "arrive": "2027-01-18 13:49",
-              "minutes": 216,
+              "airline": "Southwest",
+              "flight": "WN 2434",
+              "from": "MCI",
+              "depart": "2027-01-13 05:55",
+              "to": "MDW",
+              "arrive": "2027-01-13 07:25",
+              "minutes": 90,
               "overnight": false
             },
             {
-              "airline": "Frontier",
-              "flight": "F9 4175",
-              "from": "MCO",
-              "depart": "2027-01-18 14:59",
-              "to": "MCI",
-              "arrive": "2027-01-18 17:11",
-              "minutes": 192,
+              "airline": "Southwest",
+              "flight": "WN 2631",
+              "from": "MDW",
+              "depart": "2027-01-13 08:20",
+              "to": "BOS",
+              "arrive": "2027-01-13 11:45",
+              "minutes": 145,
               "overnight": false
             }
           ],
           "layovers": [
             {
-              "name": "Orlando International Airport",
-              "code": "MCO",
-              "minutes": 70,
+              "name": "Chicago Midway International Airport",
+              "code": "MDW",
+              "minutes": 55,
               "overnight": false
             }
           ],
-          "minutes": 478
+          "minutes": 290
+        }
+      },
+      "back": {
+        "price": 155,
+        "airlines": [
+          "Southwest"
+        ],
+        "detail": {
+          "segments": [
+            {
+              "airline": "Southwest",
+              "flight": "WN 3608",
+              "from": "BOS",
+              "depart": "2027-01-18 17:00",
+              "to": "MCI",
+              "arrive": "2027-01-18 19:55",
+              "minutes": 235,
+              "overnight": false
+            }
+          ],
+          "layovers": [],
+          "minutes": 235
         }
       }
     }
