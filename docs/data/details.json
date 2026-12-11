@@ -1060,40 +1060,40 @@
   },
   "New York City|2027-01-14|2027-01-18": {
     "price": 411,
-    "quoted": 408,
-    "checked_at": "2026-12-08T03:31:48+00:00",
+    "quoted": 411,
+    "checked_at": "2026-12-11T07:08:24+00:00",
     "max_layover_min": 180,
     "outbound": {
       "segments": [
         {
-          "airline": "United",
-          "flight": "UA 3475",
+          "airline": "Delta",
+          "flight": "DL 370",
           "from": "MCI",
-          "depart": "2027-01-14 15:25",
-          "to": "EWR",
-          "arrive": "2027-01-14 19:10",
-          "minutes": 165,
+          "depart": "2027-01-14 07:15",
+          "to": "LGA",
+          "arrive": "2027-01-14 11:04",
+          "minutes": 169,
           "overnight": false
         }
       ],
       "layovers": [],
-      "minutes": 165
+      "minutes": 169
     },
     "return": {
       "segments": [
         {
-          "airline": "United",
-          "flight": "UA 3576",
-          "from": "EWR",
-          "depart": "2027-01-18 14:39",
+          "airline": "Delta",
+          "flight": "DL 572",
+          "from": "LGA",
+          "depart": "2027-01-18 07:30",
           "to": "MCI",
-          "arrive": "2027-01-18 17:09",
-          "minutes": 210,
+          "arrive": "2027-01-18 10:02",
+          "minutes": 212,
           "overnight": false
         }
       ],
       "layovers": [],
-      "minutes": 210
+      "minutes": 212
     },
     "oneway": {
       "checked_at": "2026-12-08T03:33:24+00:00",
@@ -1146,7 +1146,7 @@
   "Washington, DC|2027-01-14|2027-01-18": {
     "price": 267,
     "quoted": 267,
-    "checked_at": "2026-12-08T03:32:01+00:00",
+    "checked_at": "2026-12-11T07:08:31+00:00",
     "max_layover_min": 180,
     "outbound": {
       "segments": [
@@ -1229,9 +1229,9 @@
     }
   },
   "London|2027-03-29|2027-04-04": {
-    "price": 1007,
-    "quoted": 940,
-    "checked_at": "2026-12-08T03:31:37+00:00",
+    "price": 1018,
+    "quoted": 951,
+    "checked_at": "2026-12-11T07:08:16+00:00",
     "max_layover_min": 420,
     "outbound": {
       "segments": [
@@ -1615,9 +1615,9 @@
     "return": null
   },
   "London|2027-05-14|2027-05-20": {
-    "price": 838,
-    "quoted": 838,
-    "checked_at": "2026-11-27T15:11:08+00:00",
+    "price": 1004,
+    "quoted": 1004,
+    "checked_at": "2026-12-11T07:08:34+00:00",
     "max_layover_min": 420,
     "outbound": {
       "segments": [
@@ -1668,7 +1668,55 @@
       ],
       "minutes": 945
     },
-    "return": null
+    "return": {
+      "segments": [
+        {
+          "airline": "British Airways",
+          "flight": "BA 2037",
+          "from": "LGW",
+          "depart": "2027-05-20 10:45",
+          "to": "MCO",
+          "arrive": "2027-05-20 15:15",
+          "minutes": 570,
+          "overnight": false
+        },
+        {
+          "airline": "American",
+          "flight": "AA 3281",
+          "from": "MCO",
+          "depart": "2027-05-20 18:01",
+          "to": "DFW",
+          "arrive": "2027-05-20 20:07",
+          "minutes": 186,
+          "overnight": false
+        },
+        {
+          "airline": "American",
+          "flight": "AA 1036",
+          "from": "DFW",
+          "depart": "2027-05-20 21:10",
+          "to": "MCI",
+          "arrive": "2027-05-20 22:50",
+          "minutes": 100,
+          "overnight": false
+        }
+      ],
+      "layovers": [
+        {
+          "name": "Orlando International Airport",
+          "code": "MCO",
+          "minutes": 166,
+          "overnight": false
+        },
+        {
+          "name": "Dallas Fort Worth International Airport",
+          "code": "DFW",
+          "minutes": 63,
+          "overnight": false
+        }
+      ],
+      "minutes": 1085
+    }
   },
   "Boston|2026-12-18|2026-12-23": {
     "price": 820,
@@ -1866,28 +1914,28 @@
   "Boston|2027-01-13|2027-01-18": {
     "price": 304,
     "quoted": 304,
-    "checked_at": "2026-12-08T03:31:47+00:00",
+    "checked_at": "2026-12-11T07:08:22+00:00",
     "max_layover_min": 180,
     "outbound": {
       "segments": [
         {
           "airline": "Southwest",
-          "flight": "WN 2434",
+          "flight": "WN 2052",
           "from": "MCI",
-          "depart": "2027-01-13 05:55",
+          "depart": "2027-01-13 11:15",
           "to": "MDW",
-          "arrive": "2027-01-13 07:25",
-          "minutes": 90,
+          "arrive": "2027-01-13 12:40",
+          "minutes": 85,
           "overnight": false
         },
         {
           "airline": "Southwest",
-          "flight": "WN 2631",
+          "flight": "WN 4414",
           "from": "MDW",
-          "depart": "2027-01-13 08:20",
+          "depart": "2027-01-13 13:25",
           "to": "BOS",
-          "arrive": "2027-01-13 11:45",
-          "minutes": 145,
+          "arrive": "2027-01-13 16:40",
+          "minutes": 135,
           "overnight": false
         }
       ],
@@ -1895,11 +1943,11 @@
         {
           "name": "Chicago Midway International Airport",
           "code": "MDW",
-          "minutes": 55,
+          "minutes": 45,
           "overnight": false
         }
       ],
-      "minutes": 290
+      "minutes": 265
     },
     "return": {
       "segments": [
