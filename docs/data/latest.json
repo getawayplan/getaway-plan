@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:08:42+00:00",
+  "generated_at": "2026-12-12T07:04:26+00:00",
   "mode": "live",
   "home_airports": [
     "MCI"
@@ -7,7 +7,7 @@
   "currency": "USD",
   "searches_used_this_month": 75,
   "monthly_search_budget": 240,
-  "estimated_searches_next_30_days": 105,
+  "estimated_searches_next_30_days": 103,
   "config": {
     "home_airports": [
       "MCI"
@@ -184,7 +184,7 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 7,
+      "days_out": 6,
       "phase": "late",
       "best_from": "2026-10-12",
       "best_until": "2026-11-16",
@@ -260,7 +260,7 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 20,
+      "days_out": 19,
       "phase": "late",
       "best_from": "2026-10-25",
       "best_until": "2026-11-29",
@@ -368,7 +368,7 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 33,
+      "days_out": 32,
       "phase": "prime",
       "best_from": "2026-11-07",
       "best_until": "2026-12-12",
@@ -392,69 +392,7 @@
       "low_price": 304,
       "observations": 8,
       "effective_price": 304,
-      "oneway": {
-        "total": 305,
-        "out_price": 150,
-        "back_price": 155,
-        "out_airlines": [
-          "Southwest"
-        ],
-        "back_airlines": [
-          "Southwest"
-        ],
-        "out_flight": {
-          "segments": [
-            {
-              "airline": "Southwest",
-              "flight": "WN 2434",
-              "from": "MCI",
-              "depart": "2027-01-13 05:55",
-              "to": "MDW",
-              "arrive": "2027-01-13 07:25",
-              "minutes": 90,
-              "overnight": false
-            },
-            {
-              "airline": "Southwest",
-              "flight": "WN 2631",
-              "from": "MDW",
-              "depart": "2027-01-13 08:20",
-              "to": "BOS",
-              "arrive": "2027-01-13 11:45",
-              "minutes": 145,
-              "overnight": false
-            }
-          ],
-          "layovers": [
-            {
-              "name": "Chicago Midway International Airport",
-              "code": "MDW",
-              "minutes": 55,
-              "overnight": false
-            }
-          ],
-          "minutes": 290
-        },
-        "back_flight": {
-          "segments": [
-            {
-              "airline": "Southwest",
-              "flight": "WN 3608",
-              "from": "BOS",
-              "depart": "2027-01-18 17:00",
-              "to": "MCI",
-              "arrive": "2027-01-18 19:55",
-              "minutes": 235,
-              "overnight": false
-            }
-          ],
-          "layovers": [],
-          "minutes": 235
-        },
-        "checked_at": "2026-12-04T22:00:48+00:00",
-        "better": false,
-        "saves": -1
-      },
+      "oneway": null,
       "under_ceiling": true,
       "lowest_yet": false,
       "outbound_flight": {
@@ -523,7 +461,7 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 7,
+      "days_out": 6,
       "phase": "late",
       "best_from": "2026-10-12",
       "best_until": "2026-11-16",
@@ -584,7 +522,7 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 21,
+      "days_out": 20,
       "phase": "late",
       "best_from": "2026-10-26",
       "best_until": "2026-11-30",
@@ -660,7 +598,7 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 34,
+      "days_out": 33,
       "phase": "prime",
       "best_from": "2026-11-08",
       "best_until": "2026-12-13",
@@ -781,7 +719,7 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 7,
+      "days_out": 6,
       "phase": "late",
       "best_from": "2026-10-12",
       "best_until": "2026-11-16",
@@ -859,7 +797,7 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 21,
+      "days_out": 20,
       "phase": "late",
       "best_from": "2026-10-26",
       "best_until": "2026-11-30",
@@ -935,7 +873,7 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 34,
+      "days_out": 33,
       "phase": "prime",
       "best_from": "2026-11-08",
       "best_until": "2026-12-13",
@@ -1055,7 +993,7 @@
       "book_lo": 60,
       "book_hi": 143,
       "max_layover_min": 420,
-      "days_out": 7,
+      "days_out": 6,
       "phase": "late",
       "best_from": "2026-07-28",
       "best_until": "2026-10-19",
@@ -1132,7 +1070,7 @@
       "book_lo": 60,
       "book_hi": 143,
       "max_layover_min": 420,
-      "days_out": 19,
+      "days_out": 18,
       "phase": "late",
       "best_from": "2026-08-09",
       "best_until": "2026-10-31",
@@ -1209,7 +1147,7 @@
       "book_lo": 60,
       "book_hi": 143,
       "max_layover_min": 420,
-      "days_out": 31,
+      "days_out": 30,
       "phase": "late",
       "best_from": "2026-08-21",
       "best_until": "2026-11-12",
@@ -1317,7 +1255,7 @@
       "book_lo": 60,
       "book_hi": 143,
       "max_layover_min": 420,
-      "days_out": 7,
+      "days_out": 6,
       "phase": "late",
       "best_from": "2026-07-28",
       "best_until": "2026-10-19",
@@ -1409,7 +1347,7 @@
       "book_lo": 60,
       "book_hi": 143,
       "max_layover_min": 420,
-      "days_out": 18,
+      "days_out": 17,
       "phase": "late",
       "best_from": "2026-08-08",
       "best_until": "2026-10-30",
@@ -1501,7 +1439,7 @@
       "book_lo": 60,
       "book_hi": 143,
       "max_layover_min": 420,
-      "days_out": 28,
+      "days_out": 27,
       "phase": "late",
       "best_from": "2026-08-18",
       "best_until": "2026-11-09",
@@ -1625,7 +1563,7 @@
       "book_lo": 27,
       "book_hi": 62,
       "max_layover_min": 180,
-      "days_out": 108,
+      "days_out": 107,
       "phase": "far",
       "best_from": "2027-01-26",
       "best_until": "2027-03-02",
@@ -1701,7 +1639,7 @@
       "book_lo": 27,
       "book_hi": 62,
       "max_layover_min": 180,
-      "days_out": 109,
+      "days_out": 108,
       "phase": "far",
       "best_from": "2027-01-27",
       "best_until": "2027-03-03",
@@ -1762,7 +1700,7 @@
       "book_lo": 27,
       "book_hi": 62,
       "max_layover_min": 180,
-      "days_out": 108,
+      "days_out": 107,
       "phase": "far",
       "best_from": "2027-01-26",
       "best_until": "2027-03-02",
@@ -1823,7 +1761,7 @@
       "book_lo": 27,
       "book_hi": 62,
       "max_layover_min": 180,
-      "days_out": 110,
+      "days_out": 109,
       "phase": "far",
       "best_from": "2027-01-28",
       "best_until": "2027-03-04",
@@ -1884,7 +1822,7 @@
       "book_lo": 27,
       "book_hi": 62,
       "max_layover_min": 180,
-      "days_out": 108,
+      "days_out": 107,
       "phase": "far",
       "best_from": "2027-01-26",
       "best_until": "2027-03-02",
@@ -1945,7 +1883,7 @@
       "book_lo": 27,
       "book_hi": 62,
       "max_layover_min": 180,
-      "days_out": 110,
+      "days_out": 109,
       "phase": "far",
       "best_from": "2027-01-28",
       "best_until": "2027-03-04",
@@ -2005,7 +1943,7 @@
       "book_lo": 55,
       "book_hi": 138,
       "max_layover_min": 420,
-      "days_out": 108,
+      "days_out": 107,
       "phase": "prime",
       "best_from": "2026-11-11",
       "best_until": "2027-02-02",
@@ -2030,103 +1968,7 @@
       "low_price": 860,
       "observations": 10,
       "effective_price": 1018,
-      "oneway": {
-        "total": 1132,
-        "out_price": 339,
-        "back_price": 793,
-        "out_airlines": [
-          "Delta"
-        ],
-        "back_airlines": [
-          "British Airways",
-          "American"
-        ],
-        "out_flight": {
-          "segments": [
-            {
-              "airline": "Delta",
-              "flight": "DL 2741",
-              "from": "MCI",
-              "depart": "2027-03-29 14:09",
-              "to": "DTW",
-              "arrive": "2027-03-29 17:02",
-              "minutes": 113,
-              "overnight": false
-            },
-            {
-              "airline": "Delta",
-              "flight": "DL 16",
-              "from": "DTW",
-              "depart": "2027-03-29 18:45",
-              "to": "LHR",
-              "arrive": "2027-03-30 07:10",
-              "minutes": 445,
-              "overnight": true
-            }
-          ],
-          "layovers": [
-            {
-              "name": "Detroit Metropolitan Wayne County Airport",
-              "code": "DTW",
-              "minutes": 103,
-              "overnight": false
-            }
-          ],
-          "minutes": 661
-        },
-        "back_flight": {
-          "segments": [
-            {
-              "airline": "British Airways",
-              "flight": "BA 2037",
-              "from": "LGW",
-              "depart": "2027-04-04 10:45",
-              "to": "MCO",
-              "arrive": "2027-04-04 15:15",
-              "minutes": 570,
-              "overnight": false
-            },
-            {
-              "airline": "American",
-              "flight": "AA 1749",
-              "from": "MCO",
-              "depart": "2027-04-04 19:40",
-              "to": "CLT",
-              "arrive": "2027-04-04 21:40",
-              "minutes": 120,
-              "overnight": false
-            },
-            {
-              "airline": "American",
-              "flight": "AA 1615",
-              "from": "CLT",
-              "depart": "2027-04-04 22:55",
-              "to": "MCI",
-              "arrive": "2027-04-05 00:28",
-              "minutes": 153,
-              "overnight": false
-            }
-          ],
-          "layovers": [
-            {
-              "name": "Orlando International Airport",
-              "code": "MCO",
-              "minutes": 265,
-              "overnight": false
-            },
-            {
-              "name": "Charlotte Douglas International Airport",
-              "code": "CLT",
-              "minutes": 75,
-              "overnight": false
-            }
-          ],
-          "minutes": 1183
-        },
-        "checked_at": "2026-12-04T22:00:41+00:00",
-        "better": false,
-        "saves": -114
-      },
+      "oneway": null,
       "under_ceiling": true,
       "lowest_yet": false,
       "outbound_flight": {
@@ -2242,7 +2084,7 @@
       "book_lo": 22,
       "book_hi": 57,
       "max_layover_min": 180,
-      "days_out": 154,
+      "days_out": 153,
       "phase": "far",
       "best_from": "2027-03-18",
       "best_until": "2027-04-22",
@@ -2301,7 +2143,7 @@
       "book_lo": 22,
       "book_hi": 57,
       "max_layover_min": 180,
-      "days_out": 155,
+      "days_out": 154,
       "phase": "far",
       "best_from": "2027-03-19",
       "best_until": "2027-04-23",
@@ -2379,7 +2221,7 @@
       "book_lo": 22,
       "book_hi": 57,
       "max_layover_min": 180,
-      "days_out": 154,
+      "days_out": 153,
       "phase": "far",
       "best_from": "2027-03-18",
       "best_until": "2027-04-22",
@@ -2440,7 +2282,7 @@
       "book_lo": 22,
       "book_hi": 57,
       "max_layover_min": 180,
-      "days_out": 156,
+      "days_out": 155,
       "phase": "far",
       "best_from": "2027-03-20",
       "best_until": "2027-04-24",
@@ -2501,7 +2343,7 @@
       "book_lo": 22,
       "book_hi": 57,
       "max_layover_min": 180,
-      "days_out": 154,
+      "days_out": 153,
       "phase": "far",
       "best_from": "2027-03-18",
       "best_until": "2027-04-22",
@@ -2562,7 +2404,7 @@
       "book_lo": 22,
       "book_hi": 57,
       "max_layover_min": 180,
-      "days_out": 156,
+      "days_out": 155,
       "phase": "far",
       "best_from": "2027-03-20",
       "best_until": "2027-04-24",
@@ -2622,7 +2464,7 @@
       "book_lo": 50,
       "book_hi": 133,
       "max_layover_min": 420,
-      "days_out": 154,
+      "days_out": 153,
       "phase": "approaching",
       "best_from": "2027-01-01",
       "best_until": "2027-03-25",
