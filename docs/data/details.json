@@ -1,24 +1,41 @@
 {
   "New York City|2026-12-18|2026-12-22": {
-    "price": 1035,
-    "quoted": 1035,
-    "checked_at": "2026-12-08T03:33:04+00:00",
+    "price": 965,
+    "quoted": 965,
+    "checked_at": "2026-12-13T05:39:11+00:00",
     "max_layover_min": 180,
     "outbound": {
       "segments": [
         {
-          "airline": "United",
-          "flight": "UA 3454",
+          "airline": "American",
+          "flight": "AA 1354",
           "from": "MCI",
-          "depart": "2026-12-18 06:39",
+          "depart": "2026-12-18 06:41",
+          "to": "CLT",
+          "arrive": "2026-12-18 09:59",
+          "minutes": 138,
+          "overnight": false
+        },
+        {
+          "airline": "American",
+          "flight": "AA 3204",
+          "from": "CLT",
+          "depart": "2026-12-18 10:35",
           "to": "EWR",
-          "arrive": "2026-12-18 10:39",
-          "minutes": 180,
+          "arrive": "2026-12-18 12:30",
+          "minutes": 115,
           "overnight": false
         }
       ],
-      "layovers": [],
-      "minutes": 180
+      "layovers": [
+        {
+          "name": "Charlotte Douglas International Airport",
+          "code": "CLT",
+          "minutes": 36,
+          "overnight": false
+        }
+      ],
+      "minutes": 289
     },
     "return": null,
     "oneway": {
@@ -87,9 +104,9 @@
     }
   },
   "New York City|2027-01-01|2027-01-05": {
-    "price": 401,
-    "quoted": 401,
-    "checked_at": "2026-12-08T03:32:11+00:00",
+    "price": 490,
+    "quoted": 490,
+    "checked_at": "2026-12-13T05:37:40+00:00",
     "max_layover_min": 180,
     "outbound": {
       "segments": [
@@ -172,42 +189,42 @@
     }
   },
   "Washington, DC|2026-12-18|2026-12-22": {
-    "price": 340,
-    "quoted": 340,
-    "checked_at": "2026-12-08T03:33:09+00:00",
+    "price": 465,
+    "quoted": 465,
+    "checked_at": "2026-12-13T05:39:13+00:00",
     "max_layover_min": 180,
     "outbound": {
       "segments": [
         {
-          "airline": "Frontier",
-          "flight": "F9 4176",
+          "airline": "American",
+          "flight": "AA 1881",
           "from": "MCI",
-          "depart": "2026-12-18 18:01",
-          "to": "MCO",
-          "arrive": "2026-12-18 21:53",
-          "minutes": 172,
+          "depart": "2026-12-18 18:31",
+          "to": "CLT",
+          "arrive": "2026-12-18 21:55",
+          "minutes": 144,
           "overnight": false
         },
         {
-          "airline": "Frontier",
-          "flight": "F9 4072",
-          "from": "MCO",
-          "depart": "2026-12-18 22:36",
+          "airline": "American",
+          "flight": "AA 2799",
+          "from": "CLT",
+          "depart": "2026-12-18 22:35",
           "to": "BWI",
-          "arrive": "2026-12-19 00:56",
-          "minutes": 140,
+          "arrive": "2026-12-18 23:57",
+          "minutes": 82,
           "overnight": false
         }
       ],
       "layovers": [
         {
-          "name": "Orlando International Airport",
-          "code": "MCO",
-          "minutes": 43,
+          "name": "Charlotte Douglas International Airport",
+          "code": "CLT",
+          "minutes": 40,
           "overnight": false
         }
       ],
-      "minutes": 355
+      "minutes": 266
     },
     "return": null,
     "oneway": {
@@ -533,75 +550,107 @@
     }
   },
   "London|2027-01-11|2027-01-18": {
-    "price": 1015,
-    "quoted": 931,
-    "checked_at": "2026-12-08T03:32:36+00:00",
+    "price": 1786,
+    "quoted": 958,
+    "checked_at": "2026-12-13T05:38:07+00:00",
     "max_layover_min": 420,
     "outbound": {
       "segments": [
         {
-          "airline": "American",
-          "flight": "AA 3622",
+          "airline": "Delta",
+          "flight": "DL 2471",
           "from": "MCI",
-          "depart": "2027-01-11 16:07",
-          "to": "ORD",
-          "arrive": "2027-01-11 18:03",
-          "minutes": 116,
+          "depart": "2027-01-11 10:55",
+          "to": "ATL",
+          "arrive": "2027-01-11 13:54",
+          "minutes": 119,
           "overnight": false
         },
         {
-          "airline": "American",
-          "flight": "AA 86",
-          "from": "ORD",
-          "depart": "2027-01-11 18:40",
-          "to": "LHR",
-          "arrive": "2027-01-12 08:35",
-          "minutes": 475,
+          "airline": "Delta",
+          "flight": "DL 82",
+          "from": "ATL",
+          "depart": "2027-01-11 15:45",
+          "to": "CDG",
+          "arrive": "2027-01-12 06:10",
+          "minutes": 505,
           "overnight": true
+        },
+        {
+          "airline": "Air France",
+          "flight": "AF 1704",
+          "from": "CDG",
+          "depart": "2027-01-12 08:50",
+          "to": "LGW",
+          "arrive": "2027-01-12 09:00",
+          "minutes": 70,
+          "overnight": false
         }
       ],
       "layovers": [
         {
-          "name": "Chicago O'Hare International Airport",
-          "code": "ORD",
-          "minutes": 37,
+          "name": "Hartsfield-Jackson Atlanta International Airport",
+          "code": "ATL",
+          "minutes": 111,
+          "overnight": false
+        },
+        {
+          "name": "A\u00e9roport de Paris-Charles de Gaulle",
+          "code": "CDG",
+          "minutes": 160,
           "overnight": false
         }
       ],
-      "minutes": 628
+      "minutes": 965
     },
     "return": {
       "segments": [
         {
-          "airline": "American",
-          "flight": "AA 51",
-          "from": "LHR",
-          "depart": "2027-01-18 08:20",
-          "to": "DFW",
-          "arrive": "2027-01-18 12:40",
-          "minutes": 620,
+          "airline": "Air France",
+          "flight": "AF 1705",
+          "from": "LGW",
+          "depart": "2027-01-18 10:00",
+          "to": "CDG",
+          "arrive": "2027-01-18 12:10",
+          "minutes": 70,
           "overnight": false
         },
         {
-          "airline": "American",
-          "flight": "AA 3331",
-          "from": "DFW",
-          "depart": "2027-01-18 14:42",
+          "airline": "Delta",
+          "flight": "DL 85",
+          "from": "CDG",
+          "depart": "2027-01-18 15:40",
+          "to": "ATL",
+          "arrive": "2027-01-18 19:54",
+          "minutes": 614,
+          "overnight": false
+        },
+        {
+          "airline": "Delta",
+          "flight": "DL 2911",
+          "from": "ATL",
+          "depart": "2027-01-18 22:40",
           "to": "MCI",
-          "arrive": "2027-01-18 16:17",
-          "minutes": 95,
+          "arrive": "2027-01-18 23:56",
+          "minutes": 136,
           "overnight": false
         }
       ],
       "layovers": [
         {
-          "name": "Dallas Fort Worth International Airport",
-          "code": "DFW",
-          "minutes": 122,
+          "name": "A\u00e9roport de Paris-Charles de Gaulle",
+          "code": "CDG",
+          "minutes": 210,
+          "overnight": false
+        },
+        {
+          "name": "Hartsfield-Jackson Atlanta International Airport",
+          "code": "ATL",
+          "minutes": 166,
           "overnight": false
         }
       ],
-      "minutes": 837
+      "minutes": 1196
     },
     "oneway": {
       "checked_at": "2026-11-06T14:58:39+00:00",
@@ -720,39 +769,143 @@
     }
   },
   "Delhi|2026-12-29|2027-01-08": {
-    "price": 2607,
-    "quoted": 2607,
-    "checked_at": "2026-12-08T03:32:46+00:00",
+    "price": 3163,
+    "quoted": 2349,
+    "checked_at": "2026-12-13T05:38:21+00:00",
     "max_layover_min": 420,
     "outbound": {
       "segments": [
         {
-          "airline": "United",
-          "flight": "UA 303",
+          "airline": "American",
+          "flight": "AA 4055",
           "from": "MCI",
-          "depart": "2026-12-29 07:31",
+          "depart": "2026-12-29 12:30",
           "to": "ORD",
-          "arrive": "2026-12-29 09:22",
+          "arrive": "2026-12-29 14:13",
+          "minutes": 103,
+          "overnight": false
+        },
+        {
+          "airline": "American",
+          "flight": "AA 1624",
+          "from": "ORD",
+          "depart": "2026-12-29 15:27",
+          "to": "JFK",
+          "arrive": "2026-12-29 19:00",
+          "minutes": 153,
+          "overnight": false
+        },
+        {
+          "airline": "American",
+          "flight": "AA 292",
+          "from": "JFK",
+          "depart": "2026-12-29 20:20",
+          "to": "DEL",
+          "arrive": "2026-12-30 21:35",
+          "minutes": 885,
+          "overnight": true
+        }
+      ],
+      "layovers": [
+        {
+          "name": "Chicago O'Hare International Airport",
+          "code": "ORD",
+          "minutes": 74,
+          "overnight": false
+        },
+        {
+          "name": "John F. Kennedy International Airport",
+          "code": "JFK",
+          "minutes": 80,
+          "overnight": false
+        }
+      ],
+      "minutes": 1295
+    },
+    "return": {
+      "segments": [
+        {
+          "airline": "Qatar Airways",
+          "flight": "QR 579",
+          "from": "DEL",
+          "depart": "2027-01-08 03:45",
+          "to": "DOH",
+          "arrive": "2027-01-08 05:35",
+          "minutes": 260,
+          "overnight": true
+        },
+        {
+          "airline": "Qatar Airways",
+          "flight": "QR 729",
+          "from": "DOH",
+          "depart": "2027-01-08 08:15",
+          "to": "DFW",
+          "arrive": "2027-01-08 15:30",
+          "minutes": 975,
+          "overnight": false
+        },
+        {
+          "airline": "American",
+          "flight": "AA 2267",
+          "from": "DFW",
+          "depart": "2027-01-08 18:13",
+          "to": "MCI",
+          "arrive": "2027-01-08 19:51",
+          "minutes": 98,
+          "overnight": false
+        }
+      ],
+      "layovers": [
+        {
+          "name": "Hamad International Airport",
+          "code": "DOH",
+          "minutes": 160,
+          "overnight": false
+        },
+        {
+          "name": "Dallas Fort Worth International Airport",
+          "code": "DFW",
+          "minutes": 163,
+          "overnight": false
+        }
+      ],
+      "minutes": 1656
+    }
+  },
+  "Delhi|2027-01-08|2027-01-18": {
+    "price": 1763,
+    "quoted": 1763,
+    "checked_at": "2026-12-13T05:38:49+00:00",
+    "max_layover_min": 420,
+    "outbound": {
+      "segments": [
+        {
+          "airline": "American",
+          "flight": "AA 4937",
+          "from": "MCI",
+          "depart": "2027-01-08 13:09",
+          "to": "ORD",
+          "arrive": "2027-01-08 15:00",
           "minutes": 111,
           "overnight": false
         },
         {
-          "airline": "United",
-          "flight": "UA 1236",
+          "airline": "American",
+          "flight": "AA 1500",
           "from": "ORD",
-          "depart": "2026-12-29 14:25",
-          "to": "EWR",
-          "arrive": "2026-12-29 17:44",
-          "minutes": 139,
+          "depart": "2027-01-08 16:00",
+          "to": "JFK",
+          "arrive": "2027-01-08 19:30",
+          "minutes": 150,
           "overnight": false
         },
         {
-          "airline": "United",
-          "flight": "UA 82",
-          "from": "EWR",
-          "depart": "2026-12-29 20:30",
+          "airline": "American",
+          "flight": "AA 292",
+          "from": "JFK",
+          "depart": "2027-01-08 20:15",
           "to": "DEL",
-          "arrive": "2026-12-30 21:50",
+          "arrive": "2027-01-09 21:35",
           "minutes": 890,
           "overnight": true
         }
@@ -761,106 +914,66 @@
         {
           "name": "Chicago O'Hare International Airport",
           "code": "ORD",
-          "minutes": 303,
+          "minutes": 60,
           "overnight": false
         },
         {
-          "name": "Newark Liberty International Airport",
-          "code": "EWR",
-          "minutes": 166,
+          "name": "John F. Kennedy International Airport",
+          "code": "JFK",
+          "minutes": 45,
           "overnight": false
         }
       ],
-      "minutes": 1609
-    },
-    "return": null
-  },
-  "Delhi|2027-01-08|2027-01-18": {
-    "price": 1901,
-    "quoted": 1819,
-    "checked_at": "2026-12-08T03:32:52+00:00",
-    "max_layover_min": 420,
-    "outbound": {
-      "segments": [
-        {
-          "airline": "United",
-          "flight": "UA 3475",
-          "from": "MCI",
-          "depart": "2027-01-08 15:25",
-          "to": "EWR",
-          "arrive": "2027-01-08 19:10",
-          "minutes": 165,
-          "overnight": false
-        },
-        {
-          "airline": "United",
-          "flight": "UA 82",
-          "from": "EWR",
-          "depart": "2027-01-08 20:30",
-          "to": "DEL",
-          "arrive": "2027-01-09 21:50",
-          "minutes": 890,
-          "overnight": true
-        }
-      ],
-      "layovers": [
-        {
-          "name": "Newark Liberty International Airport",
-          "code": "EWR",
-          "minutes": 80,
-          "overnight": false
-        }
-      ],
-      "minutes": 1135
+      "minutes": 1256
     },
     "return": {
       "segments": [
         {
-          "airline": "United",
-          "flight": "UA 83",
+          "airline": "IndiGo",
+          "flight": "6E 1307",
           "from": "DEL",
-          "depart": "2027-01-18 23:55",
-          "to": "EWR",
-          "arrive": "2027-01-19 06:30",
-          "minutes": 1025,
-          "overnight": true
-        },
-        {
-          "airline": "United",
-          "flight": "UA 272",
-          "from": "EWR",
-          "depart": "2027-01-19 10:30",
-          "to": "IAD",
-          "arrive": "2027-01-19 11:51",
-          "minutes": 81,
+          "depart": "2027-01-18 21:40",
+          "to": "DOH",
+          "arrive": "2027-01-18 23:55",
+          "minutes": 285,
           "overnight": false
         },
         {
-          "airline": "United",
-          "flight": "UA 3412",
-          "from": "IAD",
-          "depart": "2027-01-19 12:40",
+          "airline": "Qatar Airways",
+          "flight": "QR 731",
+          "from": "DOH",
+          "depart": "2027-01-19 02:10",
+          "to": "DFW",
+          "arrive": "2027-01-19 09:25",
+          "minutes": 975,
+          "overnight": true
+        },
+        {
+          "airline": "American",
+          "flight": "AA 4064",
+          "from": "DFW",
+          "depart": "2027-01-19 12:24",
           "to": "MCI",
-          "arrive": "2027-01-19 14:44",
-          "minutes": 184,
+          "arrive": "2027-01-19 14:08",
+          "minutes": 104,
           "overnight": false
         }
       ],
       "layovers": [
         {
-          "name": "Newark Liberty International Airport",
-          "code": "EWR",
-          "minutes": 240,
+          "name": "Hamad International Airport",
+          "code": "DOH",
+          "minutes": 135,
           "overnight": false
         },
         {
-          "name": "Dulles International Airport",
-          "code": "IAD",
-          "minutes": 49,
+          "name": "Dallas Fort Worth International Airport",
+          "code": "DFW",
+          "minutes": 179,
           "overnight": false
         }
       ],
-      "minutes": 1579
+      "minutes": 1678
     },
     "oneway": {
       "checked_at": "2026-11-03T15:00:53+00:00",
@@ -963,98 +1076,114 @@
     }
   },
   "London|2026-12-18|2026-12-25": {
-    "price": 1741,
-    "quoted": 1741,
-    "checked_at": "2026-12-08T03:32:48+00:00",
+    "price": 1436,
+    "quoted": 1436,
+    "checked_at": "2026-12-13T05:38:32+00:00",
     "max_layover_min": 420,
     "outbound": {
       "segments": [
         {
-          "airline": "United",
-          "flight": "UA 303",
+          "airline": "Southwest",
+          "flight": "WN 2686",
           "from": "MCI",
-          "depart": "2026-12-18 07:31",
-          "to": "ORD",
-          "arrive": "2026-12-18 09:22",
-          "minutes": 111,
+          "depart": "2026-12-18 09:15",
+          "to": "MCO",
+          "arrive": "2026-12-18 12:55",
+          "minutes": 160,
           "overnight": false
         },
         {
-          "airline": "United",
-          "flight": "UA 929",
-          "from": "ORD",
-          "depart": "2026-12-18 15:45",
-          "to": "LHR",
-          "arrive": "2026-12-19 05:55",
-          "minutes": 490,
+          "airline": "Icelandair",
+          "flight": "FI 688",
+          "from": "MCO",
+          "depart": "2026-12-18 17:50",
+          "to": "KEF",
+          "arrive": "2026-12-19 06:15",
+          "minutes": 445,
           "overnight": true
+        },
+        {
+          "airline": "Icelandair",
+          "flight": "FI 450",
+          "from": "KEF",
+          "depart": "2026-12-19 07:35",
+          "to": "LHR",
+          "arrive": "2026-12-19 10:50",
+          "minutes": 195,
+          "overnight": false
         }
       ],
       "layovers": [
         {
-          "name": "Chicago O'Hare International Airport",
-          "code": "ORD",
-          "minutes": 383,
+          "name": "Orlando International Airport",
+          "code": "MCO",
+          "minutes": 295,
+          "overnight": false
+        },
+        {
+          "name": "Keflav\u00edk International Airport",
+          "code": "KEF",
+          "minutes": 80,
           "overnight": false
         }
       ],
-      "minutes": 984
+      "minutes": 1175
     },
     "return": null
   },
   "Delhi|2026-12-18|2026-12-28": {
-    "price": 3240,
-    "quoted": 3240,
-    "checked_at": "2026-12-08T03:32:49+00:00",
+    "price": 3289,
+    "quoted": 3289,
+    "checked_at": "2026-12-13T05:38:34+00:00",
     "max_layover_min": 420,
     "outbound": {
       "segments": [
         {
           "airline": "United",
-          "flight": "UA 463",
+          "flight": "UA 4048",
           "from": "MCI",
-          "depart": "2026-12-18 11:07",
+          "depart": "2026-12-18 17:30",
           "to": "IAD",
-          "arrive": "2026-12-18 14:32",
-          "minutes": 145,
+          "arrive": "2026-12-18 21:03",
+          "minutes": 153,
           "overnight": false
         },
         {
           "airline": "United",
-          "flight": "UA 67",
+          "flight": "UA 932",
           "from": "IAD",
-          "depart": "2026-12-18 17:29",
-          "to": "EWR",
-          "arrive": "2026-12-18 18:56",
-          "minutes": 87,
-          "overnight": false
+          "depart": "2026-12-18 22:10",
+          "to": "FRA",
+          "arrive": "2026-12-19 12:00",
+          "minutes": 470,
+          "overnight": true
         },
         {
-          "airline": "United",
-          "flight": "UA 82",
-          "from": "EWR",
-          "depart": "2026-12-18 20:30",
+          "airline": "Lufthansa",
+          "flight": "LH 760",
+          "from": "FRA",
+          "depart": "2026-12-19 13:20",
           "to": "DEL",
-          "arrive": "2026-12-19 21:50",
-          "minutes": 890,
-          "overnight": true
+          "arrive": "2026-12-20 01:35",
+          "minutes": 465,
+          "overnight": false
         }
       ],
       "layovers": [
         {
           "name": "Dulles International Airport",
           "code": "IAD",
-          "minutes": 177,
+          "minutes": 67,
           "overnight": false
         },
         {
-          "name": "Newark Liberty International Airport",
-          "code": "EWR",
-          "minutes": 94,
+          "name": "Frankfurt Airport",
+          "code": "FRA",
+          "minutes": 80,
           "overnight": false
         }
       ],
-      "minutes": 1393
+      "minutes": 1235
     },
     "return": null
   },
@@ -1719,29 +1848,29 @@
     }
   },
   "Boston|2026-12-18|2026-12-23": {
-    "price": 820,
-    "quoted": 820,
-    "checked_at": "2026-12-08T03:32:51+00:00",
+    "price": 871,
+    "quoted": 871,
+    "checked_at": "2026-12-13T05:38:47+00:00",
     "max_layover_min": 180,
     "outbound": {
       "segments": [
         {
           "airline": "Southwest",
-          "flight": "WN 2693",
+          "flight": "WN 2690",
           "from": "MCI",
-          "depart": "2026-12-18 13:55",
+          "depart": "2026-12-18 05:10",
           "to": "MDW",
-          "arrive": "2026-12-18 15:25",
-          "minutes": 90,
+          "arrive": "2026-12-18 06:35",
+          "minutes": 85,
           "overnight": false
         },
         {
           "airline": "Southwest",
-          "flight": "WN 2901",
+          "flight": "WN 4113",
           "from": "MDW",
-          "depart": "2026-12-18 16:05",
+          "depart": "2026-12-18 07:45",
           "to": "BOS",
-          "arrive": "2026-12-18 19:20",
+          "arrive": "2026-12-18 11:00",
           "minutes": 135,
           "overnight": false
         }
@@ -1750,11 +1879,11 @@
         {
           "name": "Chicago Midway International Airport",
           "code": "MDW",
-          "minutes": 40,
+          "minutes": 70,
           "overnight": false
         }
       ],
-      "minutes": 265
+      "minutes": 290
     },
     "return": null
   },
