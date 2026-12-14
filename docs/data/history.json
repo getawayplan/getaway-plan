@@ -3788,5 +3788,74 @@
     ],
     "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI2LTEyLTE4agcIARIDTUNJcgcIARIDRENBcgcIARIDSUFEcgcIARIDQldJGjASCjIwMjYtMTItMjJqBwgBEgNEQ0FqBwgBEgNJQURqBwgBEgNCV0lyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
     "max_layover_min": 180
+  },
+  {
+    "ts": "2026-12-14T05:04:47+00:00",
+    "trip_id": "London|2027-03-29|2027-04-04",
+    "price": 1017,
+    "airlines": [
+      "American",
+      "British Airways"
+    ],
+    "stops": 2,
+    "duration_min": 1091,
+    "price_level": "typical",
+    "typical_range": [
+      650,
+      1200
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTAzLTI5agcIARIDTUNJcgcIARIDTEhScgcIARIDTEdXGicSCjIwMjctMDQtMDRqBwgBEgNMSFJqBwgBEgNMR1dyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 420
+  },
+  {
+    "ts": "2026-12-14T05:04:47+00:00",
+    "trip_id": "Boston|2026-12-31|2027-01-05",
+    "price": 485,
+    "airlines": [
+      "United"
+    ],
+    "stops": 1,
+    "duration_min": 388,
+    "price_level": "typical",
+    "typical_range": [
+      305,
+      570
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDTUNJcgcIARIDQk9TGh4SCjIwMjctMDEtMDVqBwgBEgNCT1NyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 180
+  },
+  {
+    "ts": "2026-12-14T05:04:51+00:00",
+    "trip_id": "Washington, DC|2027-01-01|2027-01-05",
+    "price": 289,
+    "airlines": [
+      "Frontier"
+    ],
+    "stops": 1,
+    "duration_min": 355,
+    "price_level": "typical",
+    "typical_range": [
+      215,
+      340
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTAxLTAxagcIARIDTUNJcgcIARIDRENBcgcIARIDSUFEcgcIARIDQldJGjASCjIwMjctMDEtMDVqBwgBEgNEQ0FqBwgBEgNJQURqBwgBEgNCV0lyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 180
+  },
+  {
+    "ts": "2026-12-14T05:05:09+00:00",
+    "trip_id": "London|2026-12-30|2027-01-06",
+    "price": 1326,
+    "airlines": [
+      "United"
+    ],
+    "stops": 1,
+    "duration_min": 638,
+    "price_level": "typical",
+    "typical_range": [
+      900,
+      1300
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI2LTEyLTMwagcIARIDTUNJcgcIARIDTEhScgcIARIDTEdXGicSCjIwMjctMDEtMDZqBwgBEgNMSFJqBwgBEgNMR1dyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 420
   }
 ]
