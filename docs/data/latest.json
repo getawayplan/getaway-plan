@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T05:05:11+00:00",
+  "generated_at": "2026-12-15T11:26:44+00:00",
   "mode": "live",
   "home_airports": [
     "MCI"
@@ -7,7 +7,7 @@
   "currency": "USD",
   "searches_used_this_month": 100,
   "monthly_search_budget": 240,
-  "estimated_searches_next_30_days": 93,
+  "estimated_searches_next_30_days": 95,
   "config": {
     "home_airports": [
       "MCI"
@@ -184,7 +184,7 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 4,
+      "days_out": 3,
       "phase": "late",
       "best_from": "2026-10-12",
       "best_until": "2026-11-16",
@@ -260,7 +260,7 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 17,
+      "days_out": 16,
       "phase": "late",
       "best_from": "2026-10-25",
       "best_until": "2026-11-29",
@@ -336,7 +336,7 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 30,
+      "days_out": 29,
       "phase": "late",
       "best_from": "2026-11-07",
       "best_until": "2026-12-12",
@@ -429,7 +429,7 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 4,
+      "days_out": 3,
       "phase": "late",
       "best_from": "2026-10-12",
       "best_until": "2026-11-16",
@@ -507,7 +507,7 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 18,
+      "days_out": 17,
       "phase": "late",
       "best_from": "2026-10-26",
       "best_until": "2026-11-30",
@@ -583,7 +583,7 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 31,
+      "days_out": 30,
       "phase": "late",
       "best_from": "2026-11-08",
       "best_until": "2026-12-13",
@@ -607,52 +607,7 @@
       "low_price": 315,
       "observations": 11,
       "effective_price": 411,
-      "oneway": {
-        "total": 412,
-        "out_price": 206,
-        "back_price": 206,
-        "out_airlines": [
-          "Delta"
-        ],
-        "back_airlines": [
-          "Southwest"
-        ],
-        "out_flight": {
-          "segments": [
-            {
-              "airline": "Delta",
-              "flight": "DL 5262",
-              "from": "MCI",
-              "depart": "2027-01-14 10:14",
-              "to": "JFK",
-              "arrive": "2027-01-14 14:06",
-              "minutes": 172,
-              "overnight": false
-            }
-          ],
-          "layovers": [],
-          "minutes": 172
-        },
-        "back_flight": {
-          "segments": [
-            {
-              "airline": "Southwest",
-              "flight": "WN 4798",
-              "from": "LGA",
-              "depart": "2027-01-18 08:45",
-              "to": "MCI",
-              "arrive": "2027-01-18 11:05",
-              "minutes": 200,
-              "overnight": false
-            }
-          ],
-          "layovers": [],
-          "minutes": 200
-        },
-        "checked_at": "2026-12-08T03:33:24+00:00",
-        "better": false,
-        "saves": -1
-      },
+      "oneway": null,
       "under_ceiling": true,
       "lowest_yet": false,
       "outbound_flight": {
@@ -704,7 +659,7 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 4,
+      "days_out": 3,
       "phase": "late",
       "best_from": "2026-10-12",
       "best_until": "2026-11-16",
@@ -782,7 +737,7 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 18,
+      "days_out": 17,
       "phase": "late",
       "best_from": "2026-10-26",
       "best_until": "2026-11-30",
@@ -860,7 +815,7 @@
       "book_lo": 32,
       "book_hi": 67,
       "max_layover_min": 180,
-      "days_out": 31,
+      "days_out": 30,
       "phase": "late",
       "best_from": "2026-11-08",
       "best_until": "2026-12-13",
@@ -884,52 +839,7 @@
       "low_price": 237,
       "observations": 11,
       "effective_price": 267,
-      "oneway": {
-        "total": 268,
-        "out_price": 134,
-        "back_price": 134,
-        "out_airlines": [
-          "Southwest"
-        ],
-        "back_airlines": [
-          "Southwest"
-        ],
-        "out_flight": {
-          "segments": [
-            {
-              "airline": "Southwest",
-              "flight": "WN 1099",
-              "from": "MCI",
-              "depart": "2027-01-14 11:40",
-              "to": "DCA",
-              "arrive": "2027-01-14 15:00",
-              "minutes": 140,
-              "overnight": false
-            }
-          ],
-          "layovers": [],
-          "minutes": 140
-        },
-        "back_flight": {
-          "segments": [
-            {
-              "airline": "Southwest",
-              "flight": "WN 4842",
-              "from": "DCA",
-              "depart": "2027-01-18 12:35",
-              "to": "MCI",
-              "arrive": "2027-01-18 14:30",
-              "minutes": 175,
-              "overnight": false
-            }
-          ],
-          "layovers": [],
-          "minutes": 175
-        },
-        "checked_at": "2026-12-08T03:33:18+00:00",
-        "better": false,
-        "saves": -1
-      },
+      "oneway": null,
       "under_ceiling": true,
       "lowest_yet": false,
       "outbound_flight": {
@@ -980,7 +890,7 @@
       "book_lo": 60,
       "book_hi": 143,
       "max_layover_min": 420,
-      "days_out": 4,
+      "days_out": 3,
       "phase": "late",
       "best_from": "2026-07-28",
       "best_until": "2026-10-19",
@@ -1074,7 +984,7 @@
       "book_lo": 60,
       "book_hi": 143,
       "max_layover_min": 420,
-      "days_out": 16,
+      "days_out": 15,
       "phase": "late",
       "best_from": "2026-08-09",
       "best_until": "2026-10-31",
@@ -1183,7 +1093,7 @@
       "book_lo": 60,
       "book_hi": 143,
       "max_layover_min": 420,
-      "days_out": 28,
+      "days_out": 27,
       "phase": "late",
       "best_from": "2026-08-21",
       "best_until": "2026-11-12",
@@ -1324,7 +1234,7 @@
       "book_lo": 60,
       "book_hi": 143,
       "max_layover_min": 420,
-      "days_out": 4,
+      "days_out": 3,
       "phase": "late",
       "best_from": "2026-07-28",
       "best_until": "2026-10-19",
@@ -1417,7 +1327,7 @@
       "book_lo": 60,
       "book_hi": 143,
       "max_layover_min": 420,
-      "days_out": 15,
+      "days_out": 14,
       "phase": "late",
       "best_from": "2026-08-08",
       "best_until": "2026-10-30",
@@ -1557,7 +1467,7 @@
       "book_lo": 60,
       "book_hi": 143,
       "max_layover_min": 420,
-      "days_out": 25,
+      "days_out": 24,
       "phase": "late",
       "best_from": "2026-08-18",
       "best_until": "2026-11-09",
@@ -1697,7 +1607,7 @@
       "book_lo": 27,
       "book_hi": 62,
       "max_layover_min": 180,
-      "days_out": 105,
+      "days_out": 104,
       "phase": "far",
       "best_from": "2027-01-26",
       "best_until": "2027-03-02",
@@ -1773,7 +1683,7 @@
       "book_lo": 27,
       "book_hi": 62,
       "max_layover_min": 180,
-      "days_out": 106,
+      "days_out": 105,
       "phase": "far",
       "best_from": "2027-01-27",
       "best_until": "2027-03-03",
@@ -1834,7 +1744,7 @@
       "book_lo": 27,
       "book_hi": 62,
       "max_layover_min": 180,
-      "days_out": 105,
+      "days_out": 104,
       "phase": "far",
       "best_from": "2027-01-26",
       "best_until": "2027-03-02",
@@ -1895,7 +1805,7 @@
       "book_lo": 27,
       "book_hi": 62,
       "max_layover_min": 180,
-      "days_out": 107,
+      "days_out": 106,
       "phase": "far",
       "best_from": "2027-01-28",
       "best_until": "2027-03-04",
@@ -1956,7 +1866,7 @@
       "book_lo": 27,
       "book_hi": 62,
       "max_layover_min": 180,
-      "days_out": 105,
+      "days_out": 104,
       "phase": "far",
       "best_from": "2027-01-26",
       "best_until": "2027-03-02",
@@ -2017,7 +1927,7 @@
       "book_lo": 27,
       "book_hi": 62,
       "max_layover_min": 180,
-      "days_out": 107,
+      "days_out": 106,
       "phase": "far",
       "best_from": "2027-01-28",
       "best_until": "2027-03-04",
@@ -2077,7 +1987,7 @@
       "book_lo": 55,
       "book_hi": 138,
       "max_layover_min": 420,
-      "days_out": 105,
+      "days_out": 104,
       "phase": "prime",
       "best_from": "2026-11-11",
       "best_until": "2027-02-02",
@@ -2314,7 +2224,7 @@
       "book_lo": 22,
       "book_hi": 57,
       "max_layover_min": 180,
-      "days_out": 151,
+      "days_out": 150,
       "phase": "far",
       "best_from": "2027-03-18",
       "best_until": "2027-04-22",
@@ -2373,7 +2283,7 @@
       "book_lo": 22,
       "book_hi": 57,
       "max_layover_min": 180,
-      "days_out": 152,
+      "days_out": 151,
       "phase": "far",
       "best_from": "2027-03-19",
       "best_until": "2027-04-23",
@@ -2451,7 +2361,7 @@
       "book_lo": 22,
       "book_hi": 57,
       "max_layover_min": 180,
-      "days_out": 151,
+      "days_out": 150,
       "phase": "far",
       "best_from": "2027-03-18",
       "best_until": "2027-04-22",
@@ -2512,7 +2422,7 @@
       "book_lo": 22,
       "book_hi": 57,
       "max_layover_min": 180,
-      "days_out": 153,
+      "days_out": 152,
       "phase": "far",
       "best_from": "2027-03-20",
       "best_until": "2027-04-24",
@@ -2573,7 +2483,7 @@
       "book_lo": 22,
       "book_hi": 57,
       "max_layover_min": 180,
-      "days_out": 151,
+      "days_out": 150,
       "phase": "far",
       "best_from": "2027-03-18",
       "best_until": "2027-04-22",
@@ -2634,7 +2544,7 @@
       "book_lo": 22,
       "book_hi": 57,
       "max_layover_min": 180,
-      "days_out": 153,
+      "days_out": 152,
       "phase": "far",
       "best_from": "2027-03-20",
       "best_until": "2027-04-24",
@@ -2694,7 +2604,7 @@
       "book_lo": 50,
       "book_hi": 133,
       "max_layover_min": 420,
-      "days_out": 151,
+      "days_out": 150,
       "phase": "approaching",
       "best_from": "2027-01-01",
       "best_until": "2027-03-25",
