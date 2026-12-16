@@ -3857,5 +3857,56 @@
     ],
     "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI2LTEyLTMwagcIARIDTUNJcgcIARIDTEhScgcIARIDTEdXGicSCjIwMjctMDEtMDZqBwgBEgNMSFJqBwgBEgNMR1dyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
     "max_layover_min": 420
+  },
+  {
+    "ts": "2026-12-16T06:58:42+00:00",
+    "trip_id": "Boston|2027-01-13|2027-01-18",
+    "price": 304,
+    "airlines": [
+      "Southwest"
+    ],
+    "stops": 1,
+    "duration_min": 290,
+    "price_level": "low",
+    "typical_range": [
+      285,
+      485
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTEzagcIARIDTUNJcgcIARIDQk9TGh4SCjIwMjctMDEtMThqBwgBEgNCT1NyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 180
+  },
+  {
+    "ts": "2026-12-16T06:58:54+00:00",
+    "trip_id": "New York City|2027-01-14|2027-01-18",
+    "price": 411,
+    "airlines": [
+      "Delta"
+    ],
+    "stops": 0,
+    "duration_min": 169,
+    "price_level": "typical",
+    "typical_range": [
+      255,
+      470
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTAxLTE0agcIARIDTUNJcgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSGjASCjIwMjctMDEtMThqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 180
+  },
+  {
+    "ts": "2026-12-16T06:59:10+00:00",
+    "trip_id": "Washington, DC|2027-01-14|2027-01-18",
+    "price": 267,
+    "airlines": [
+      "American"
+    ],
+    "stops": 0,
+    "duration_min": 150,
+    "price_level": "typical",
+    "typical_range": [
+      220,
+      360
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTAxLTE0agcIARIDTUNJcgcIARIDRENBcgcIARIDSUFEcgcIARIDQldJGjASCjIwMjctMDEtMThqBwgBEgNEQ0FqBwgBEgNJQURqBwgBEgNCV0lyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 180
   }
 ]

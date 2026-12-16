@@ -1224,7 +1224,7 @@
   "New York City|2027-01-14|2027-01-18": {
     "price": 411,
     "quoted": 411,
-    "checked_at": "2026-12-11T07:08:24+00:00",
+    "checked_at": "2026-12-16T06:58:54+00:00",
     "max_layover_min": 180,
     "outbound": {
       "segments": [
@@ -1309,7 +1309,7 @@
   "Washington, DC|2027-01-14|2027-01-18": {
     "price": 267,
     "quoted": 267,
-    "checked_at": "2026-12-11T07:08:31+00:00",
+    "checked_at": "2026-12-16T06:59:10+00:00",
     "max_layover_min": 180,
     "outbound": {
       "segments": [
@@ -2045,28 +2045,28 @@
   "Boston|2027-01-13|2027-01-18": {
     "price": 304,
     "quoted": 304,
-    "checked_at": "2026-12-11T07:08:22+00:00",
+    "checked_at": "2026-12-16T06:58:42+00:00",
     "max_layover_min": 180,
     "outbound": {
       "segments": [
         {
           "airline": "Southwest",
-          "flight": "WN 2052",
+          "flight": "WN 2434",
           "from": "MCI",
-          "depart": "2027-01-13 11:15",
+          "depart": "2027-01-13 05:55",
           "to": "MDW",
-          "arrive": "2027-01-13 12:40",
-          "minutes": 85,
+          "arrive": "2027-01-13 07:25",
+          "minutes": 90,
           "overnight": false
         },
         {
           "airline": "Southwest",
-          "flight": "WN 4414",
+          "flight": "WN 2631",
           "from": "MDW",
-          "depart": "2027-01-13 13:25",
+          "depart": "2027-01-13 08:20",
           "to": "BOS",
-          "arrive": "2027-01-13 16:40",
-          "minutes": 135,
+          "arrive": "2027-01-13 11:45",
+          "minutes": 145,
           "overnight": false
         }
       ],
@@ -2074,11 +2074,11 @@
         {
           "name": "Chicago Midway International Airport",
           "code": "MDW",
-          "minutes": 45,
+          "minutes": 55,
           "overnight": false
         }
       ],
-      "minutes": 265
+      "minutes": 290
     },
     "return": {
       "segments": [
