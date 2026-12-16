@@ -1392,9 +1392,9 @@
     }
   },
   "London|2027-03-29|2027-04-04": {
-    "price": 1017,
-    "quoted": 950,
-    "checked_at": "2026-12-14T05:04:41+00:00",
+    "price": 1016,
+    "quoted": 949,
+    "checked_at": "2026-12-16T22:12:26+00:00",
     "max_layover_min": 420,
     "outbound": {
       "segments": [

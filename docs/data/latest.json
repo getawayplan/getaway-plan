@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T06:59:10+00:00",
+  "generated_at": "2026-12-16T22:12:35+00:00",
   "mode": "live",
   "home_airports": [
     "MCI"
   ],
   "currency": "USD",
-  "searches_used_this_month": 103,
+  "searches_used_this_month": 105,
   "monthly_search_budget": 240,
   "estimated_searches_next_30_days": 95,
   "config": {
@@ -1993,7 +1993,7 @@
       "best_until": "2027-02-02",
       "check_every_days": 3,
       "status": "ok",
-      "price": 1017,
+      "price": 1016,
       "airlines": [
         "American",
         "British Airways"
@@ -2006,12 +2006,12 @@
         650,
         1200
       ],
-      "observed_at": "2026-12-14T05:04:47+00:00",
-      "prev_price": 1018,
+      "observed_at": "2026-12-16T22:12:35+00:00",
+      "prev_price": 1017,
       "delta": -1,
       "low_price": 860,
-      "observations": 11,
-      "effective_price": 1017,
+      "observations": 12,
+      "effective_price": 1016,
       "oneway": {
         "total": 1133,
         "out_price": 344,
@@ -2107,7 +2107,7 @@
         },
         "checked_at": "2026-12-14T05:05:11+00:00",
         "better": false,
-        "saves": -116
+        "saves": -117
       },
       "under_ceiling": true,
       "lowest_yet": false,
