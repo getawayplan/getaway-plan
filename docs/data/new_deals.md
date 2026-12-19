@@ -1,25 +1,7 @@
 Fares worth a look: newly under your price limit, or the lowest yet (prices include taxes; bags extra, and fares can change before you book):
 
-- **Washington, DC** 2027-03-31 → 2027-04-04: $358 round trip, taxes included (your limit $350), Southwest, nonstop
-  - lowest price yet (was $374), Google rates this fare typical for this route
-  - Out: WN 1423 7:35 AM MCI → 11:00 AM DCA
-  - Back: WN 1147 8:00 AM DCA → 9:50 AM MCI
-  - Google Flights: https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTAzLTMxagcIARIDTUNJcgcIARIDRENBcgcIARIDSUFEcgcIARIDQldJGjASCjIwMjctMDQtMDRqBwgBEgNEQ0FqBwgBEgNJQURqBwgBEgNCV0lyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ
-- **New York City** 2027-05-14 → 2027-05-18: $409 round trip, taxes included (your limit $500), American, 1 stop(s)
-  - $91 under your limit, lowest price yet (was $455), Google rates this fare typical for this route
-  - Out: AA 4964, AA 1936 9:05 AM MCI → 4:31 PM EWR
-  - Back: AA 3087, AA 6490 2:20 PM EWR → 7:12 PM MCI
-  - Google Flights: https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTA1LTE0agcIARIDTUNJcgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSGjASCjIwMjctMDUtMThqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ
-- **New York City** 2027-05-16 → 2027-05-20: $461 round trip, taxes included (your limit $500), Southwest, nonstop
-  - $39 under your limit, lowest price yet (was $480), Google rates this fare typical for this route
-  - Out: WN 1421 5:05 AM MCI → 8:50 AM LGA
-  - Back: WN 2492 6:35 PM LGA → 8:50 PM MCI
-  - Google Flights: https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTA1LTE2agcIARIDTUNJcgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSGjASCjIwMjctMDUtMjBqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ
-- **Washington, DC** 2027-05-14 → 2027-05-18: $358 round trip, taxes included (your limit $350), American, nonstop
-  - lowest price yet (was $434), Google rates this fare typical for this route
-  - Out: AA 4064 6:00 AM MCI → 9:29 AM DCA
-  - Google Flights: https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTA1LTE0agcIARIDTUNJcgcIARIDRENBcgcIARIDSUFEcgcIARIDQldJGjASCjIwMjctMDUtMThqBwgBEgNEQ0FqBwgBEgNJQURqBwgBEgNCV0lyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ
-- **Washington, DC** 2027-05-16 → 2027-05-20: $373 round trip, taxes included (your limit $350), Southwest, nonstop
-  - lowest price yet (was $459), Google rates this fare typical for this route
-  - Out: WN 2578 7:40 AM MCI → 11:00 AM DCA
-  - Google Flights: https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTA1LTE2agcIARIDTUNJcgcIARIDRENBcgcIARIDSUFEcgcIARIDQldJGjASCjIwMjctMDUtMjBqBwgBEgNEQ0FqBwgBEgNJQURqBwgBEgNCV0lyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ
+- **Delhi** 2026-12-30 → 2027-01-09: $2,271 round trip, taxes included (your limit $2,400), Delta, Air France, 2 stop(s)
+  - $129 under your limit, Google rates this fare typical for this route
+  - Out: DL 5590, AF 61, AF 226 11:10 AM MCI → 11:30 PM DEL
+  - Back: KL 872, DL 47, DL 5408 3:20 AM DEL → 5:31 PM MCI
+  - Google Flights: https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI2LTEyLTMwagcIARIDTUNJcgcIARIDREVMGh4SCjIwMjctMDEtMDlqBwgBEgNERUxyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ
