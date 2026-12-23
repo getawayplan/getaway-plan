@@ -5080,5 +5080,143 @@
     ],
     "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTA4agcIARIDTUNJcgcIARIDREVMGh4SCjIwMjctMDEtMThqBwgBEgNERUxyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
     "max_layover_min": 420
+  },
+  {
+    "ts": "2026-12-23T19:58:06+00:00",
+    "trip_id": "Boston|2026-12-24|2026-12-29",
+    "price": 983,
+    "airlines": [
+      "United"
+    ],
+    "stops": 1,
+    "duration_min": 311,
+    "price_level": "high",
+    "typical_range": [
+      305,
+      570
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI2LTEyLTI0agcIARIDTUNJcgcIARIDQk9TGh4SCjIwMjYtMTItMjlqBwgBEgNCT1NyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 180
+  },
+  {
+    "ts": "2026-12-23T19:58:08+00:00",
+    "trip_id": "New York City|2026-12-24|2026-12-28",
+    "price": 960,
+    "airlines": [
+      "American"
+    ],
+    "stops": 1,
+    "duration_min": 289,
+    "price_level": "high",
+    "typical_range": [
+      325,
+      610
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI2LTEyLTI0agcIARIDTUNJcgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSGjASCjIwMjYtMTItMjhqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 180
+  },
+  {
+    "ts": "2026-12-23T19:58:29+00:00",
+    "trip_id": "New York City|2027-01-04|2027-01-08",
+    "price": 707,
+    "airlines": [
+      "American"
+    ],
+    "stops": 1,
+    "duration_min": 298,
+    "price_level": "typical",
+    "typical_range": [
+      240,
+      425
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTAxLTA0agcIARIDTUNJcgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSGjASCjIwMjctMDEtMDhqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 180
+  },
+  {
+    "ts": "2026-12-23T19:58:31+00:00",
+    "trip_id": "Washington, DC|2026-12-24|2026-12-28",
+    "price": 561,
+    "airlines": [
+      "United"
+    ],
+    "stops": 0,
+    "duration_min": 145,
+    "price_level": "high",
+    "typical_range": [
+      230,
+      400
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI2LTEyLTI0agcIARIDTUNJcgcIARIDRENBcgcIARIDSUFEcgcIARIDQldJGjASCjIwMjYtMTItMjhqBwgBEgNEQ0FqBwgBEgNJQURqBwgBEgNCV0lyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 180
+  },
+  {
+    "ts": "2026-12-23T19:58:46+00:00",
+    "trip_id": "Washington, DC|2027-01-04|2027-01-08",
+    "price": 320,
+    "airlines": [
+      "Frontier"
+    ],
+    "stops": 1,
+    "duration_min": 353,
+    "price_level": "typical",
+    "typical_range": [
+      225,
+      355
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTAxLTA0agcIARIDTUNJcgcIARIDRENBcgcIARIDSUFEcgcIARIDQldJGjASCjIwMjctMDEtMDhqBwgBEgNEQ0FqBwgBEgNJQURqBwgBEgNCV0lyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 180
+  },
+  {
+    "ts": "2026-12-23T19:58:48+00:00",
+    "trip_id": "London|2026-12-24|2026-12-31",
+    "price": 1478,
+    "airlines": [
+      "United"
+    ],
+    "stops": 1,
+    "duration_min": 787,
+    "price_level": "typical",
+    "typical_range": [
+      980,
+      1550
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI2LTEyLTI0agcIARIDTUNJcgcIARIDTEhScgcIARIDTEdXGicSCjIwMjYtMTItMzFqBwgBEgNMSFJqBwgBEgNMR1dyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 420
+  },
+  {
+    "ts": "2026-12-23T19:58:50+00:00",
+    "trip_id": "Delhi|2026-12-24|2027-01-03",
+    "price": 2981,
+    "airlines": [
+      "United",
+      "Lufthansa"
+    ],
+    "stops": 2,
+    "duration_min": 1379,
+    "price_level": "typical",
+    "typical_range": [
+      1650,
+      3100
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI2LTEyLTI0agcIARIDTUNJcgcIARIDREVMGh4SCjIwMjctMDEtMDNqBwgBEgNERUxyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 420
+  },
+  {
+    "ts": "2026-12-23T19:58:56+00:00",
+    "trip_id": "Delhi|2027-01-01|2027-01-11",
+    "price": 1903,
+    "airlines": [
+      "Delta",
+      "Air France"
+    ],
+    "stops": 2,
+    "duration_min": 1350,
+    "price_level": "high",
+    "typical_range": [
+      1000,
+      1650
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTAxagcIARIDTUNJcgcIARIDREVMGh4SCjIwMjctMDEtMTFqBwgBEgNERUxyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 420
   }
 ]
