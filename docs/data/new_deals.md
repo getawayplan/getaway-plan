@@ -1,0 +1,21 @@
+Fares worth a look: newly under your price limit, or the lowest yet (prices include taxes; bags extra, and fares can change before you book):
+
+- **Washington, DC** 2027-01-06 → 2027-01-10: $280 round trip, taxes included (your limit $350), Frontier, 1 stop(s)
+  - $70 under your limit, Google rates this fare typical for this route
+  - Out: F9 4176, F9 4072 4:01 PM MCI → 12:36 AM BWI
+  - Google Flights: https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTAxLTA2agcIARIDTUNJcgcIARIDRENBcgcIARIDSUFEcgcIARIDQldJGjASCjIwMjctMDEtMTBqBwgBEgNEQ0FqBwgBEgNJQURqBwgBEgNCV0lyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ
+- **London** 2027-01-04 → 2027-01-11: $1,071 round trip, taxes included (your limit $1,200), American, 1 stop(s)
+  - $129 under your limit, Google rates this fare typical for this route
+  - Out: AA 1500, AA 78 5:14 PM MCI → 12:10 PM LHR
+  - Back: AA 733, AA 1615 11:45 AM LHR → 7:41 PM MCI
+  - Google Flights: https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTAxLTA0agcIARIDTUNJcgcIARIDTEhScgcIARIDTEdXGicSCjIwMjctMDEtMTFqBwgBEgNMSFJqBwgBEgNMR1dyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ
+- **Delhi** 2026-12-28 → 2027-01-07: $2,204 round trip, taxes included (your limit $2,400), United, 2 stop(s)
+  - $196 under your limit, Google rates this fare typical for this route
+  - Out: UA 463, UA 67, UA 82 11:07 AM MCI → 9:50 PM DEL
+  - Back: UA 83, UA 1525, UA 561 11:55 PM DEL → 2:18 PM MCI
+  - Google Flights: https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI2LTEyLTI4agcIARIDTUNJcgcIARIDREVMGh4SCjIwMjctMDEtMDdqBwgBEgNERUxyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ
+- **Delhi** 2027-01-03 → 2027-01-13: $1,725 round trip, taxes included (your limit $2,400), Delta, Air France, 2 stop(s)
+  - $675 under your limit, Google rates this fare HIGH for this route
+  - Out: DL 4541, AF 41, AF 214 3:25 PM MCI → 3:10 AM DEL
+  - Back: KL 872, DL 49, DL 5408 3:20 AM DEL → 7:19 PM MCI
+  - Google Flights: https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTAzagcIARIDTUNJcgcIARIDREVMGh4SCjIwMjctMDEtMTNqBwgBEgNERUxyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ
