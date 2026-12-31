@@ -1453,45 +1453,5 @@
       ],
       "minutes": 325
     }
-  },
-  "Boston|2027-01-06|2027-01-11": {
-    "price": 836,
-    "quoted": 836,
-    "checked_at": "2026-12-28T23:48:57+00:00",
-    "max_layover_min": 180,
-    "outbound": {
-      "segments": [
-        {
-          "airline": "Southwest",
-          "flight": "WN 2452",
-          "from": "MCI",
-          "depart": "2027-01-06 08:25",
-          "to": "STL",
-          "arrive": "2027-01-06 09:30",
-          "minutes": 65,
-          "overnight": false
-        },
-        {
-          "airline": "Southwest",
-          "flight": "WN 4598",
-          "from": "STL",
-          "depart": "2027-01-06 10:30",
-          "to": "BOS",
-          "arrive": "2027-01-06 14:05",
-          "minutes": 155,
-          "overnight": false
-        }
-      ],
-      "layovers": [
-        {
-          "name": "St. Louis Lambert International Airport",
-          "code": "STL",
-          "minutes": 60,
-          "overnight": false
-        }
-      ],
-      "minutes": 280
-    },
-    "return": null
   }
 }
