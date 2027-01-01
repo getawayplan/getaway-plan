@@ -1,0 +1,22 @@
+Fares worth a look: newly under your price limit, or the lowest yet (prices include taxes; bags extra, and fares can change before you book):
+
+- **London** 2027-01-07 → 2027-01-14: $1,032 round trip, taxes included (your limit $1,200), American, 1 stop(s)
+  - $168 under your limit, Google rates this fare typical for this route
+  - Out: AA 3622, AA 86 4:07 PM MCI → 8:35 AM LHR
+  - Back: EI 159, EI 125, AA 4120 12:10 PM LHR → 11:48 PM MCI
+  - Google Flights: https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTAxLTA3agcIARIDTUNJcgcIARIDTEhScgcIARIDTEdXGicSCjIwMjctMDEtMTRqBwgBEgNMSFJqBwgBEgNMR1dyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ
+- **London** 2027-01-11 → 2027-01-18: $1,072 round trip, taxes included (your limit $1,200), American, 1 stop(s)
+  - $128 under your limit, Google rates this fare typical for this route
+  - Out: AA 3622, AA 86 4:07 PM MCI → 8:35 AM LHR
+  - Back: AA 51, AA 3331 8:20 AM LHR → 4:17 PM MCI
+  - Google Flights: https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTAxLTExagcIARIDTUNJcgcIARIDTEhScgcIARIDTEdXGicSCjIwMjctMDEtMThqBwgBEgNMSFJqBwgBEgNMR1dyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ
+- **Delhi** 2027-01-02 → 2027-01-12: $1,710 round trip, taxes included (your limit $2,400), American, 2 stop(s)
+  - $690 under your limit, Google rates this fare HIGH for this route
+  - Out: AA 5107, AA 4396, AA 292 9:50 AM MCI → 9:35 PM DEL
+  - Back: AA 293, AA 3050, AA 4937 11:55 PM DEL → 12:33 PM MCI
+  - Google Flights: https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTAyagcIARIDTUNJcgcIARIDREVMGh4SCjIwMjctMDEtMTJqBwgBEgNERUxyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ
+- **Delhi** 2027-01-05 → 2027-01-15: $1,682 round trip, taxes included (your limit $2,400), United, Lufthansa, 2 stop(s)
+  - $718 under your limit, Google rates this fare HIGH for this route
+  - Out: UA 708, LH 481, LH 762 1:38 PM MCI → 12:05 AM DEL
+  - Back: AF 225, DL 83, DL 1660 1:25 AM DEL → 4:21 PM MCI
+  - Google Flights: https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTA1agcIARIDTUNJcgcIARIDREVMGh4SCjIwMjctMDEtMTVqBwgBEgNERUxyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ

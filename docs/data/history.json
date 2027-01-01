@@ -5718,5 +5718,298 @@
     ],
     "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI2LTEyLTI5agcIARIDTUNJcgcIARIDTEhScgcIARIDTEdXGicSCjIwMjctMDEtMDVqBwgBEgNMSFJqBwgBEgNMR1dyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
     "max_layover_min": 420
+  },
+  {
+    "ts": "2027-01-01T21:20:16+00:00",
+    "trip_id": "London|2027-03-29|2027-04-04",
+    "price": 1027,
+    "airlines": [
+      "American",
+      "British Airways"
+    ],
+    "stops": 2,
+    "duration_min": 917,
+    "price_level": "typical",
+    "typical_range": [
+      650,
+      1200
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTAzLTI5agcIARIDTUNJcgcIARIDTEhScgcIARIDTEdXGicSCjIwMjctMDQtMDRqBwgBEgNMSFJqBwgBEgNMR1dyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 420
+  },
+  {
+    "ts": "2027-01-01T21:20:21+00:00",
+    "trip_id": "London|2027-05-14|2027-05-20",
+    "price": 1001,
+    "airlines": [
+      "American",
+      "British Airways"
+    ],
+    "stops": 2,
+    "duration_min": 1096,
+    "price_level": "typical",
+    "typical_range": [
+      970,
+      1400
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTA1LTE0agcIARIDTUNJcgcIARIDTEhScgcIARIDTEdXGicSCjIwMjctMDUtMjBqBwgBEgNMSFJqBwgBEgNMR1dyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 420
+  },
+  {
+    "ts": "2027-01-01T21:20:22+00:00",
+    "trip_id": "Boston|2027-01-08|2027-01-13",
+    "price": 998,
+    "airlines": [
+      "American"
+    ],
+    "stops": 1,
+    "duration_min": 296,
+    "price_level": "high",
+    "typical_range": [
+      295,
+      500
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTA4agcIARIDTUNJcgcIARIDQk9TGh4SCjIwMjctMDEtMTNqBwgBEgNCT1NyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 180
+  },
+  {
+    "ts": "2027-01-01T21:20:24+00:00",
+    "trip_id": "New York City|2027-01-08|2027-01-12",
+    "price": 590,
+    "airlines": [
+      "American"
+    ],
+    "stops": 1,
+    "duration_min": 345,
+    "price_level": "high",
+    "typical_range": [
+      295,
+      450
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTAxLTA4agcIARIDTUNJcgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSGjASCjIwMjctMDEtMTJqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 180
+  },
+  {
+    "ts": "2027-01-01T21:20:26+00:00",
+    "trip_id": "Washington, DC|2027-01-08|2027-01-12",
+    "price": 466,
+    "airlines": [
+      "American"
+    ],
+    "stops": 1,
+    "duration_min": 263,
+    "price_level": "typical",
+    "typical_range": [
+      225,
+      340
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTAxLTA4agcIARIDTUNJcgcIARIDRENBcgcIARIDSUFEcgcIARIDQldJGjASCjIwMjctMDEtMTJqBwgBEgNEQ0FqBwgBEgNJQURqBwgBEgNCV0lyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 180
+  },
+  {
+    "ts": "2027-01-01T21:20:31+00:00",
+    "trip_id": "London|2027-01-07|2027-01-14",
+    "price": 1032,
+    "airlines": [
+      "American"
+    ],
+    "stops": 1,
+    "duration_min": 628,
+    "price_level": "typical",
+    "typical_range": [
+      730,
+      1100
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTAxLTA3agcIARIDTUNJcgcIARIDTEhScgcIARIDTEdXGicSCjIwMjctMDEtMTRqBwgBEgNMSFJqBwgBEgNMR1dyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 420
+  },
+  {
+    "ts": "2027-01-01T21:20:36+00:00",
+    "trip_id": "Delhi|2027-01-02|2027-01-12",
+    "price": 1710,
+    "airlines": [
+      "American"
+    ],
+    "stops": 2,
+    "duration_min": 1455,
+    "price_level": "high",
+    "typical_range": [
+      1100,
+      1650
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTAyagcIARIDTUNJcgcIARIDREVMGh4SCjIwMjctMDEtMTJqBwgBEgNERUxyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 420
+  },
+  {
+    "ts": "2027-01-01T21:20:43+00:00",
+    "trip_id": "Delhi|2027-01-05|2027-01-15",
+    "price": 1682,
+    "airlines": [
+      "United",
+      "Lufthansa"
+    ],
+    "stops": 2,
+    "duration_min": 1377,
+    "price_level": "high",
+    "typical_range": [
+      1100,
+      1650
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTA1agcIARIDTUNJcgcIARIDREVMGh4SCjIwMjctMDEtMTVqBwgBEgNERUxyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 420
+  },
+  {
+    "ts": "2027-01-01T21:20:45+00:00",
+    "trip_id": "New York City|2027-01-02|2027-01-06",
+    "price": 906,
+    "airlines": [
+      "United"
+    ],
+    "stops": 1,
+    "duration_min": 397,
+    "price_level": "high",
+    "typical_range": [
+      295,
+      450
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTAxLTAyagcIARIDTUNJcgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSGjASCjIwMjctMDEtMDZqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 180
+  },
+  {
+    "ts": "2027-01-01T21:20:47+00:00",
+    "trip_id": "Washington, DC|2027-01-02|2027-01-06",
+    "price": 488,
+    "airlines": [
+      "Southwest"
+    ],
+    "stops": 0,
+    "duration_min": 140,
+    "price_level": "high",
+    "typical_range": [
+      225,
+      340
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTAxLTAyagcIARIDTUNJcgcIARIDRENBcgcIARIDSUFEcgcIARIDQldJGjASCjIwMjctMDEtMDZqBwgBEgNEQ0FqBwgBEgNJQURqBwgBEgNCV0lyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 180
+  },
+  {
+    "ts": "2027-01-01T21:20:49+00:00",
+    "trip_id": "Boston|2027-01-02|2027-01-07",
+    "price": 1112,
+    "airlines": [
+      "American"
+    ],
+    "stops": 1,
+    "duration_min": 304,
+    "price_level": "high",
+    "typical_range": [
+      295,
+      500
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTAyagcIARIDTUNJcgcIARIDQk9TGh4SCjIwMjctMDEtMDdqBwgBEgNCT1NyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 180
+  },
+  {
+    "ts": "2027-01-01T21:20:51+00:00",
+    "trip_id": "London|2027-01-02|2027-01-09",
+    "price": 1231,
+    "airlines": [
+      "United"
+    ],
+    "stops": 1,
+    "duration_min": 680,
+    "price_level": "high",
+    "typical_range": [
+      730,
+      1100
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTAxLTAyagcIARIDTUNJcgcIARIDTEhScgcIARIDTEdXGicSCjIwMjctMDEtMDlqBwgBEgNMSFJqBwgBEgNMR1dyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 420
+  },
+  {
+    "ts": "2027-01-01T21:20:58+00:00",
+    "trip_id": "Boston|2027-01-13|2027-01-18",
+    "price": 827,
+    "airlines": [
+      "Southwest"
+    ],
+    "stops": 1,
+    "duration_min": 280,
+    "price_level": "typical",
+    "typical_range": [
+      295,
+      500
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTEzagcIARIDTUNJcgcIARIDQk9TGh4SCjIwMjctMDEtMThqBwgBEgNCT1NyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 180
+  },
+  {
+    "ts": "2027-01-01T21:21:00+00:00",
+    "trip_id": "New York City|2027-01-14|2027-01-18",
+    "price": 789,
+    "airlines": [
+      "Delta"
+    ],
+    "stops": 0,
+    "duration_min": 169,
+    "price_level": "high",
+    "typical_range": [
+      305,
+      510
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTAxLTE0agcIARIDTUNJcgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSGjASCjIwMjctMDEtMThqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 180
+  },
+  {
+    "ts": "2027-01-01T21:21:01+00:00",
+    "trip_id": "Washington, DC|2027-01-14|2027-01-18",
+    "price": 524,
+    "airlines": [
+      "American"
+    ],
+    "stops": 1,
+    "duration_min": 263,
+    "price_level": "typical",
+    "typical_range": [
+      230,
+      375
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhowEgoyMDI3LTAxLTE0agcIARIDTUNJcgcIARIDRENBcgcIARIDSUFEcgcIARIDQldJGjASCjIwMjctMDEtMThqBwgBEgNEQ0FqBwgBEgNJQURqBwgBEgNCV0lyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 180
+  },
+  {
+    "ts": "2027-01-01T21:21:06+00:00",
+    "trip_id": "London|2027-01-11|2027-01-18",
+    "price": 1072,
+    "airlines": [
+      "American"
+    ],
+    "stops": 1,
+    "duration_min": 628,
+    "price_level": "typical",
+    "typical_range": [
+      730,
+      1100
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhonEgoyMDI3LTAxLTExagcIARIDTUNJcgcIARIDTEhScgcIARIDTEdXGicSCjIwMjctMDEtMThqBwgBEgNMSFJqBwgBEgNMR1dyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 420
+  },
+  {
+    "ts": "2027-01-01T21:21:14+00:00",
+    "trip_id": "Delhi|2027-01-08|2027-01-18",
+    "price": 1616,
+    "airlines": [
+      "Delta",
+      "KLM"
+    ],
+    "stops": 2,
+    "duration_min": 1355,
+    "price_level": "typical",
+    "typical_range": [
+      1100,
+      1650
+    ],
+    "link": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTA4agcIARIDTUNJcgcIARIDREVMGh4SCjIwMjctMDEtMThqBwgBEgNERUxyBwgBEgNNQ0lAAUgBcAGYAQE&tfu=EgIIAQ",
+    "max_layover_min": 420
   }
 ]
